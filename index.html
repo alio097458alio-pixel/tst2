@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>كورة بلس لايف ⚽ | بث مباشر</title>
+<title>كورة بلس لايف | بث مباشر</title>
 <link rel="icon" href="logo.jpeg" type="image/jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@ html,body{margin:0}
 body{background:radial-gradient(800px 420px at 8% -4%,rgba(20,184,102,.16),transparent 60%) fixed,radial-gradient(700px 400px at 100% 100%,rgba(255,201,60,.1),transparent 60%) fixed,var(--bg);color:var(--ink);font:16px/1.6 Cairo,sans-serif;min-height:100vh}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px max(14px,calc(50% - 600px));color:#fff;background:linear-gradient(135deg,#021f10,#06562c 55%,#032a15);border-bottom:3px solid var(--gold);box-shadow:0 6px 24px rgba(0,0,0,.25)}
+header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px max(14px,calc(50% - 520px));color:#fff;background:linear-gradient(135deg,#021f10,#06562c 55%,#032a15);border-bottom:3px solid var(--gold);box-shadow:0 6px 24px rgba(0,0,0,.25)}
 .brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.45rem;cursor:pointer}
 .brand b{color:var(--gold)}
 .logo{width:50px;height:50px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid var(--gold);box-shadow:0 0 0 4px rgba(255,201,60,.2),0 0 20px rgba(255,201,60,.4)}
@@ -25,28 +25,23 @@ header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-betwe
 .btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
 .btn.main{background:linear-gradient(135deg,var(--pitch),var(--pitch2));color:#fff;border:0;box-shadow:0 6px 16px rgba(11,138,72,.35)}
 .btn:disabled{opacity:.5;cursor:not-allowed;transform:none;filter:none}
-#authBtn,#bell{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35);border-radius:99px}
-main{max-width:1200px;margin:auto;padding:16px}
+#authBtn{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35);border-radius:99px}
+main{max-width:1040px;margin:auto;padding:16px}
 #news{display:flex;gap:10px;align-items:center;background:linear-gradient(135deg,rgba(255,201,60,.22),rgba(255,179,0,.08));border-inline-start:5px solid var(--gold);border-radius:14px;padding:12px 16px;font-weight:700;margin-bottom:16px}
-#news i{font-style:normal;animation:pop 1.6s infinite}
-@keyframes pop{50%{transform:scale(1.3) rotate(-10deg)}}
-#hero{position:relative;overflow:hidden;text-align:center;color:#fff;border-radius:28px;padding:34px 16px 28px;margin-bottom:18px;min-height:300px;border:1px solid rgba(255,201,60,.45);background:radial-gradient(circle at 50% 0,rgba(30,196,106,.5),transparent 60%),linear-gradient(145deg,#021a0e,#06602f 55%,#021a0e);box-shadow:0 18px 50px rgba(2,26,14,.4)}
-#hero::before{content:"";position:absolute;inset:0;background:var(--hero,none) center/cover no-repeat}
-#hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,26,14,.35),rgba(2,26,14,.78))}
-#hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.13;pointer-events:none}
+#hero{position:relative;overflow:hidden;text-align:center;color:#fff;border-radius:28px;padding:30px 16px 26px;margin-bottom:18px;border:1px solid rgba(255,201,60,.45);background:radial-gradient(circle at 50% 0,rgba(30,196,106,.5),transparent 60%),linear-gradient(145deg,#021a0e,#06602f 55%,#021a0e);box-shadow:0 18px 50px rgba(2,26,14,.4)}
+#hero.has-bg{background-size:cover;background-position:center}
+#hero.has-bg::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,26,14,.72),rgba(2,26,14,.45));z-index:0}
+#hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.15;pointer-events:none}
 #hero>*{position:relative;z-index:1}
-#hero>svg{position:absolute}
-.fb{position:absolute!important;font-size:2rem;opacity:.3;animation:drift 6s ease-in-out infinite}
-@keyframes drift{50%{transform:translateY(-14px) rotate(25deg)}}
 .lw{position:relative;width:128px;height:128px;margin:0 auto 12px}
 .lw::before{content:"";position:absolute;inset:-9px;border-radius:50%;background:conic-gradient(var(--gold),transparent 30%,var(--pitch2),transparent 65%,var(--gold));animation:spin 6s linear infinite}
 .lw img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;background:#fff;border:4px solid var(--gold)}
 @keyframes spin{to{transform:rotate(360deg)}}
-#hero h1{margin:0;font-size:clamp(2rem,7vw,3.4rem);font-weight:900;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+#hero h1{margin:0;font-size:clamp(2rem,7vw,3.2rem);font-weight:900;text-shadow:0 4px 18px rgba(0,0,0,.45)}
 #hero h1 b{color:var(--gold)}
-#hero p{margin:4px 0 16px;opacity:.95;font-weight:600;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+#hero p{margin:4px 0 16px;opacity:.9;font-weight:600}
 .stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}
-.stats div{min-width:104px;padding:8px 14px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);font-size:.85rem;font-weight:700}
+.stats div{min-width:104px;padding:8px 14px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);font-size:.85rem;font-weight:700}
 .stats strong{display:block;font-size:1.6rem;line-height:1.2;color:var(--gold)}
 .cta{font:inherit;cursor:pointer;border:0;border-radius:99px;padding:11px 34px;font-weight:900;color:#18351f;background:linear-gradient(135deg,#ffd95c,#ffae00);box-shadow:0 6px 22px rgba(255,201,60,.5);transition:.2s}
 .cta:hover{transform:scale(1.05)}
@@ -54,28 +49,25 @@ main{max-width:1200px;margin:auto;padding:16px}
 .tabs button{white-space:nowrap;border-radius:99px;padding:9px 20px}
 .tabs .on,.chips .on{background:linear-gradient(135deg,var(--pitch),var(--pitch2));color:#fff;border-color:transparent;box-shadow:0 5px 14px rgba(11,138,72,.35)}
 #q{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:11px 20px;margin-bottom:10px}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:6px;padding-bottom:4px}
-.chips button{border-radius:99px;white-space:nowrap;padding:7px 16px;font-size:.9rem}
-.chips .lv{border-color:rgba(239,43,79,.5);color:var(--live)}
-.chips .lv.on{background:var(--live);color:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:6px}
+.chips button{border-radius:99px;white-space:nowrap;padding:6px 16px;font-size:.88rem}
 #list{scroll-margin-top:90px}
 .sec{margin:22px 0 8px}
-.sh{display:flex;align-items:center;gap:10px;font-size:1.2rem;font-weight:900;margin:0 0 12px}
+.sh{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:900;margin:0 0 12px}
 .sh::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}
 .sh em{font-style:normal;background:var(--pitch);color:#fff;border-radius:99px;padding:0 11px;font-size:.85rem}
 .sh.live{color:var(--live)}.sh.live em{background:var(--live)}
 .dot{width:11px;height:11px;border-radius:50%;background:var(--live);animation:pulse 1.2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(239,43,79,.7)}100%{box-shadow:0 0 0 12px transparent}}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px}
 .card,.panel{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:18px 16px 14px;box-shadow:var(--sh)}
 .card{cursor:pointer;transition:.25s}
 .card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--pitch),var(--gold))}
-.card::after{content:"⚽";position:absolute;left:-12px;bottom:-18px;font-size:5.5rem;opacity:.05;transform:rotate(-15deg)}
 .card:hover{transform:translateY(-5px);border-color:var(--gold)}
 .card.live{border-color:rgba(239,43,79,.6);box-shadow:0 0 0 1px rgba(239,43,79,.25),0 10px 34px rgba(239,43,79,.2)}
 .card.live::before{background:linear-gradient(90deg,var(--live),#ff9a5c,var(--live));background-size:200% 100%;animation:sl 2s linear infinite}
 @keyframes sl{to{background-position:-200% 0}}
-.card.done{opacity:.92}
+.card.done{opacity:.85}
 .ct,.cf{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.84rem;color:var(--mute);font-weight:700}
 .lg{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:2px 12px;color:var(--ink)}
 .pl{border-radius:99px;padding:2px 12px;font-size:.78rem;font-weight:900;color:#fff;background:#6b7f74}
@@ -83,21 +75,19 @@ main{max-width:1200px;margin:auto;padding:16px}
 .pl.live::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.2s infinite}
 .pl.soon{background:var(--gold);color:#3a2c00}
 .vs{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:16px 0}
-.tm{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:1rem;line-height:1.3}
-.bi{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;object-fit:contain;padding:4px;background:#fff;border:3px solid var(--gold);box-shadow:0 4px 14px rgba(11,138,72,.3);font:900 1.6rem Cairo;font-style:normal;color:#fff}
-i.bi{background:linear-gradient(135deg,var(--pitch),var(--pitch2));padding:0}
+.tm{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:.95rem;line-height:1.3}
+.bi{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid var(--gold);box-shadow:0 4px 14px rgba(11,138,72,.3);font:900 1.5rem Cairo;font-style:normal;color:#fff;background:linear-gradient(135deg,var(--pitch),var(--pitch2))}
+img.bi{background:#fff}
 .mid{display:flex;flex-direction:column;align-items:center;gap:2px}
-.sc{background:linear-gradient(135deg,var(--deep),var(--pitch));color:#fff;border-radius:14px;padding:6px 16px;font-size:1.5rem;font-weight:900;letter-spacing:1px;box-shadow:0 5px 14px rgba(4,55,29,.35)}
+.sc{background:linear-gradient(135deg,var(--deep),var(--pitch));color:#fff;border-radius:14px;padding:6px 16px;font-size:1.4rem;font-weight:900;letter-spacing:1px;box-shadow:0 5px 14px rgba(4,55,29,.35)}
 .live .sc{color:var(--gold);text-shadow:0 0 12px rgba(255,201,60,.7)}
 .soon .sc{font-size:1.05rem;opacity:.85}
-.done .sc{background:linear-gradient(135deg,#34413a,#5b6b62)}
 .mid small{color:var(--mute);font-weight:700}
 .cf{margin-bottom:10px}
 .acts{display:flex;gap:8px}
 .acts .btn{flex:1}
 .acts .main{flex:3}
 .empty{text-align:center;color:var(--mute);padding:46px 10px}
-.empty i{display:block;font-style:normal;font-size:3rem;animation:drift 3s infinite}
 .ch{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.1rem;margin-bottom:12px}
 .ch i{font-style:normal;display:grid;place-items:center;width:50px;height:50px;border-radius:16px;font-size:1.5rem;background:linear-gradient(135deg,var(--pitch),var(--pitch2))}
 .back{margin-bottom:12px}
@@ -107,8 +97,7 @@ i.bi{background:linear-gradient(135deg,var(--pitch),var(--pitch2));padding:0}
 .screen{position:relative;aspect-ratio:16/9;background:radial-gradient(circle,#0a2a18,#000)}
 .stage:fullscreen .screen{flex:1;aspect-ratio:auto}
 #media,#media video,#media iframe{width:100%;height:100%;border:0;display:block;background:#000}
-.ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;padding:16px;background:rgba(0,0,0,.78);overflow:auto}
-.ov input{font:inherit;width:min(100%,420px);border-radius:12px;border:1px solid var(--line);padding:9px 12px;background:var(--card);color:var(--ink)}
+.ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;padding:16px;background:rgba(0,0,0,.72)}
 .sp{width:46px;height:46px;border-radius:50%;border:5px solid rgba(255,255,255,.2);border-top-color:var(--gold);animation:spin 1s linear infinite}
 .wt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .panel h3{margin:0 0 10px}
@@ -116,90 +105,77 @@ i.bi{background:linear-gradient(135deg,var(--pitch),var(--pitch2));padding:0}
 .fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:12px}
 .fg label{display:grid;gap:3px;font-size:.82rem;font-weight:700;color:var(--mute)}
 .fg .w{grid-column:1/-1}
-.fg input,.fg select,.rq input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;width:100%}
+.fg input,.fg select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;width:100%}
 .u{display:flex;align-items:center;gap:12px}
 .u .bi{width:46px;height:46px;font-size:1.2rem}
 .u div{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .u small{color:var(--mute);display:block}
-.rq{display:grid;gap:8px}
 #wChannels{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chanBtn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer;transition:.2s;font-size:.9rem}
 .chanBtn:hover{transform:translateY(-2px);border-color:var(--gold)}
 .chanBtn.on{background:linear-gradient(135deg,var(--pitch),var(--pitch2));color:#fff;border-color:transparent;box-shadow:0 5px 14px rgba(11,138,72,.35)}
-.chanBtn .q{background:rgba(255,255,255,.25);border-radius:99px;padding:0 8px;font-size:.72rem}
+.chanBtn .q{background:rgba(255,255,255,.2);border-radius:99px;padding:0 8px;font-size:.72rem}
 .chBox{margin:12px 0;padding:12px;border-radius:16px;background:var(--card2);border:1px solid var(--line)}
-.chBox h4{margin:0 0 8px;font-size:.92rem;font-weight:900;color:var(--mute)}
-/* تفاصيل المباراة */
-#wDetail{display:grid;gap:14px;margin:14px 0}
-.gl{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);margin-bottom:6px;flex-wrap:wrap}
-.gl small{color:var(--mute);font-weight:700}
-.gl em{font-style:normal;margin-inline-start:auto;color:var(--mute);font-size:.85rem;font-weight:700}
-.tw{overflow-x:auto}
-.tw table{width:100%;border-collapse:collapse;font-size:.9rem;text-align:center;min-width:480px}
-.tw th{color:var(--mute);font-weight:700;padding:6px 4px;border-bottom:2px solid var(--line)}
-.tw td{padding:7px 4px;border-bottom:1px solid var(--line)}
-.tw td.n{text-align:start;font-weight:700;white-space:nowrap}
-.tw tr.me{background:rgba(255,201,60,.22);font-weight:900}
-.tw td.pt{font-weight:900;color:var(--pitch)}
+.chBox h4{margin:0 0 8px;font-size:.92rem;font-weight:900;color:var(--mute);display:flex;align-items:center;gap:6px}
 #login{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:rgba(2,15,8,.75);backdrop-filter:blur(6px)}
 #login form{width:min(100%,400px);display:grid;gap:10px}
 #login input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
-#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,30px);opacity:0;pointer-events:none;z-index:60;background:var(--deep);color:#fff;border:2px solid var(--gold);border-radius:14px;padding:10px 20px;font-weight:700;transition:.3s;max-width:92vw;text-align:center}
+#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,30px);opacity:0;pointer-events:none;z-index:60;background:var(--deep);color:#fff;border:2px solid var(--gold);border-radius:14px;padding:10px 20px;font-weight:700;transition:.3s}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 #toast.bad{background:var(--live);border-color:#fff}
 footer{text-align:center;color:var(--mute);padding:26px 10px 34px;font-size:.88rem}
-@media(min-width:900px){#hero{min-height:380px;padding:52px 16px 40px}.bi{width:72px;height:72px}}
-@media(max-width:640px){#who{display:none}.brand{font-size:1.15rem}.logo{width:42px;height:42px}.lw{width:98px;height:98px}main{padding:12px}.bi{width:76px;height:76px}.grid{grid-template-columns:1fr}.tm{font-size:1.05rem}.sc{font-size:1.6rem}.acts{flex-wrap:wrap}.card{padding:20px 16px 16px}.acts .btn{padding:12px 16px}}
+#maint{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--deep);color:#fff;text-align:center;padding:20px}
+#maint h1{font-size:2rem;margin:0 0 10px;color:var(--gold)}
+@media(max-width:640px){#who{display:none}.brand{font-size:1.15rem}.logo{width:42px;height:42px}.lw{width:98px;height:98px}main{padding:12px}.bi{width:52px;height:52px}.acts{flex-wrap:wrap}.screen{aspect-ratio:16/10}.stage{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div id="maint" hidden><div><h1>الموقع تحت الصيانة</h1><p>نعمل على تحسين الخدمة، عودوا قريبًا.</p></div></div>
+
 <header>
-  <div class="brand" data-act="home"><img class="logo" src="logo.jpeg" alt="كورة بلس"><span>كورة بلس <b>لايف</b></span></div>
-  <div class="hdr"><span id="who"></span><button class="btn" id="bell" data-act="bell" title="الإشعارات">🔕</button><button class="btn" id="authBtn" data-act="auth">تسجيل الدخول</button></div>
+  <div class="brand" data-act="home"><img class="logo" id="siteLogo" src="logo.jpeg" alt="كورة بلس"><span>كورة بلس <b>لايف</b></span></div>
+  <div class="hdr"><span id="who"></span><button class="btn" id="authBtn" data-act="auth">تسجيل الدخول</button></div>
 </header>
 
 <main>
-  <div id="news" hidden><i>📢</i><span id="newsTxt"></span></div>
+  <div id="news" hidden><span id="newsTxt"></span></div>
 
   <div id="home">
     <section id="hero">
       <svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#fff" stroke-width="3"><rect x="20" y="20" width="760" height="260"/><path d="M400 20v260"/><circle cx="400" cy="150" r="48"/><rect x="20" y="80" width="110" height="140"/><rect x="670" y="80" width="110" height="140"/></svg>
-      <span class="fb" style="top:14px;inset-inline-start:6%">⚽</span><span class="fb" style="bottom:18px;inset-inline-end:7%;animation-delay:-3s">⚽</span>
       <div class="lw"><img src="logo.jpeg" alt="كورة بلس لايف" class="logo-img"></div>
       <h1>كورة بلس <b>لايف</b></h1>
       <p>أقوى المباريات بث مباشر وبجودة عالية</p>
-      <div class="stats"><div><strong id="sLive">0</strong>🔴 مباشر الآن</div><div><strong id="sToday">0</strong>📅 مباريات اليوم</div><div><strong id="sChan">0</strong>📺 قنوات</div></div>
-      <button class="cta" data-act="go">▶ تصفح المباريات</button>
+      <div class="stats"><div><strong id="sLive">0</strong>مباشر الآن</div><div><strong id="sToday">0</strong>مباريات اليوم</div><div><strong id="sChan">0</strong>قنوات</div></div>
+      <button class="cta" data-act="go">تصفح المباريات</button>
     </section>
     <nav class="tabs" id="tabs"></nav>
-    <div id="tools"><input id="q" type="search" placeholder="🔍 ابحث عن فريق أو بطولة أو قناة"><div class="chips" id="filters"></div></div>
+    <div id="tools"><input id="q" type="search" placeholder="ابحث عن فريق أو بطولة أو قناة"><div class="chips" id="filters"></div></div>
     <form id="edit" class="panel" hidden></form>
     <div id="list"></div>
   </div>
 
   <section id="watch" hidden>
-    <button class="btn back" data-act="back">→ رجوع للمباريات</button>
+    <button class="btn back" data-act="back">رجوع للمباريات</button>
     <div class="stage" id="stage">
       <div class="sb" id="wTitle"></div>
       <div class="screen"><div id="media"></div><div class="ov" id="ov" hidden></div></div>
     </div>
     <div class="wt">
-      <button class="btn main" data-act="reload">🔄 تحديث البث</button>
-      <button class="btn" data-act="next">⏭ السيرفر التالي</button>
-      <button class="btn" data-act="full">⛶ ملء الشاشة</button>
-      <button class="btn" data-act="share">🔗 مشاركة</button>
+      <button class="btn main" data-act="reload">تحديث البث</button>
+      <button class="btn" data-act="full">ملء الشاشة</button>
+      <button class="btn" data-act="share">مشاركة</button>
     </div>
-    <div id="wChannelsWrap"></div>
     <div class="card" id="wInfo" style="cursor:default"></div>
-    <div id="wDetail"></div>
+    <div id="wChannelsWrap"></div>
     <div id="wMore"></div>
   </section>
 </main>
 
 <div id="login" hidden data-act="closeLogin">
   <form class="panel" id="loginForm">
-    <h3>👋 أهلاً بك في كورة بلس</h3>
+    <h3>أهلاً بك في كورة بلس</h3>
     <input name="name" placeholder="الاسم (للحساب الجديد)">
     <input name="email" type="email" placeholder="البريد الإلكتروني" required>
     <input name="pass" type="password" placeholder="كلمة السر (6 أحرف على الأقل)" minlength="6" required>
@@ -208,13 +184,13 @@ footer{text-align:center;color:var(--mute);padding:26px 10px 34px;font-size:.88r
   </form>
 </div>
 <div id="toast"></div>
-<footer>⚽ كورة بلس لايف — جميع الحقوق محفوظة</footer>
+<footer>كورة بلس لايف — جميع الحقوق محفوظة</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
 import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile, signOut } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
-import { getDatabase, ref, onValue, get, set, push, update, remove } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-database.js";
+import { getDatabase, ref, onValue, get, set, push, update, remove, onDisconnect, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-database.js";
 
 const ADMIN_EMAILS = [];
 const app = initializeApp({
@@ -227,219 +203,144 @@ const app = initializeApp({
 });
 const auth = getAuth(app), db = getDatabase(app), $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const data = { matches:{}, channels:{}, users:{}, blocked:{}, matchChannels:{}, names:{}, requests:{} }, loaded = {};
+const data = { matches:{}, channels:{}, users:{}, blocked:{}, matchChannels:{}, settings:{} }, loaded = {};
 const ST = { soon:"لم تبدأ", live:"مباشر الآن", done:"انتهت" }, OR = { live:0, soon:1, done:2 };
+const st = m => OR[m.status] !== undefined ? m.status : "soon";
 const D = t => { const d = new Date(t); return isNaN(d) ? null : d; };
-/* وقت المباراة: ts (UTC) هو المرجع، وإلا نص الموعد */
-const MD = m => m.ts ? new Date(+m.ts) : D(m.time);
-const LIVE_MAX = 165 * 6e4, SOON_MAX = 180 * 6e4;
-/* الحالة الفعلية: أي مباراة "مباشرة" مضى على بدايتها أكثر من 2:45 ساعة تُعتبر منتهية */
-const st = m => {
-  let s = OR[m.status] !== undefined ? m.status : "soon"; const d = MD(m);
-  if (d) { const a = Date.now() - d; if (s === "live" && a > LIVE_MAX) s = "done"; else if (s === "soon" && a > SOON_MAX) s = "done"; }
-  return s;
-};
 const TITLE = document.title;
-const BALL = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#fff"/><text x="32" y="45" font-size="38" text-anchor="middle">⚽</text></svg>');
-const LS = { get:k => { try { return localStorage.getItem(k); } catch { return null; } }, set:(k,v) => { try { localStorage.setItem(k,v); } catch {} } };
-let view = null, tab = "matches", admin = false, editId = null, hls = null, subs = [], cur = null, tok = 0, lastErr = false, tt, ready, fin = false;
-let srv = [], si = 0, tried = new Set(), stallT = null, detT = null, det = { id:null };
+let filter = "all", tab = "matches", admin = false, editId = null, hls = null, subs = [], cur = null, tok = 0, lastErr = false, tt, ready;
 const authReady = new Promise(r => ready = r);
+
+/* ★ تنسيق الوقت بتوقيت القاهرة دائمًا */
+const CAIRO_TZ = "Africa/Cairo";
+const fmtCairo = (d, opts) => d ? new Intl.DateTimeFormat("ar-EG", { timeZone: CAIRO_TZ, ...opts }).format(d) : "—";
+const whenCairo = d => d ? fmtCairo(d, { weekday:"short", day:"numeric", month:"short", hour:"numeric", minute:"2-digit" }) : "—";
+const timeCairo = d => d ? fmtCairo(d, { hour:"numeric", minute:"2-digit" }) : "";
+
+/* ★ قاموس تعريب موسّع */
+const AR_MAP = new Map("Premier League=الدوري الإنجليزي الممتاز|English Premier League=الدوري الإنجليزي الممتاز|La Liga=الدوري الإسباني|Spanish La Liga=الدوري الإسباني|Serie A=الدوري الإيطالي|Italian Serie A=الدوري الإيطالي|Bundesliga=الدوري الألماني|German Bundesliga=الدوري الألماني|Ligue 1=الدوري الفرنسي|French Ligue 1=الدوري الفرنسي|UEFA Champions League=دوري أبطال أوروبا|Champions League=دوري أبطال أوروبا|UEFA Europa League=الدوري الأوروبي|Europa League=الدوري الأوروبي|Conference League=دوري المؤتمر الأوروبي|Egyptian Premier League=الدوري المصري الممتاز|Egypt Premier League=الدوري المصري الممتاز|Saudi Pro League=دوري روشن السعودي|CAF Champions League=دوري أبطال أفريقيا|CAF Confederation Cup=الكونفدرالية الأفريقية|FA Cup=كأس الاتحاد الإنجليزي|EFL Cup=كأس الرابطة الإنجليزية|Carabao Cup=كأس الرابطة الإنجليزية|Copa del Rey=كأس ملك إسبانيا|World Cup=كأس العالم|Africa Cup of Nations=كأس الأمم الأفريقية|AFC Champions League=دوري أبطال آسيا|Eredivisie=الدوري الهولندي|Primeira Liga=الدوري البرتغالي|Super Lig=الدوري التركي|Real Madrid=ريال مدريد|Barcelona=برشلونة|Atletico Madrid=أتلتيكو مدريد|Sevilla=إشبيلية|Valencia=فالنسيا|Villarreal=فياريال|Real Sociedad=ريال سوسيداد|Athletic Club=أتلتيك بلباو|Real Betis=ريال بيتيس|Manchester City=مانشستر سيتي|Manchester United=مانشستر يونايتد|Liverpool=ليفربول|Arsenal=أرسنال|Chelsea=تشيلسي|Tottenham Hotspur=توتنهام|Tottenham=توتنهام|Newcastle United=نيوكاسل|Aston Villa=أستون فيلا|West Ham United=وست هام|Everton=إيفرتون|Bayern Munich=بايرن ميونخ|Borussia Dortmund=بوروسيا دورتموند|Bayer Leverkusen=باير ليفركوزن|RB Leipzig=لايبزيج|Paris Saint-Germain=باريس سان جيرمان|PSG=باريس سان جيرمان|Marseille=مارسيليا|Lyon=ليون|Monaco=موناكو|Juventus=يوفنتوس|Inter=إنتر ميلان|Inter Milan=إنتر ميلان|AC Milan=ميلان|Milan=ميلان|Napoli=نابولي|Roma=روما|AS Roma=روما|Lazio=لاتسيو|Atalanta=أتالانتا|Lecce=ليتشي|Fiorentina=فيورنتينا|Torino=تورينو|Bologna=بولونيا|Benfica=بنفيكا|Porto=بورتو|Sporting CP=سبورتينج لشبونة|Ajax=أياكس|Al Ahly=الأهلي|Zamalek=الزمالك|Pyramids=بيراميدز|Al Masry=المصري|Ismaily=الإسماعيلي|Future FC=فيوتشر|Ceramica Cleopatra=سيراميكا كليوباترا|Al Hilal=الهلال|Al Nassr=النصر|Al Ittihad=الاتحاد|Al Ahli=الأهلي السعودي|Al Ahli Jeddah=الأهلي السعودي|Al Shabab=الشباب|Al Ettifaq=الاتفاق|Wydad AC=الوداد|Raja Casablanca=الرجاء|Mamelodi Sundowns=صنداونز|Egypt=مصر|Saudi Arabia=السعودية|Morocco=المغرب|Algeria=الجزائر|Tunisia=تونس|Senegal=السنغال|Nigeria=نيجيريا|Brazil=البرازيل|Argentina=الأرجنتين|France=فرنسا|Germany=ألمانيا|Spain=إسبانيا|England=إنجلترا|Portugal=البرتغال|Italy=إيطاليا|Netherlands=هولندا|Belgium=بلجيكا|Croatia=كرواتيا|Uruguay=الأوروغواي|Modern Sport=مودرن سبورت|Al Gaish=طلائع الجيش|Smouha=سموحة|Al Bank Al Ahly=البنك الأهلي|Enppi=إنبي|Zed FC=زد|Al Mokawloon=المقاولون العرب|Ghazl El Mahalla=غزل المحلة|Wadi Degla=وادي دجلة|El Entag El Harby=الإنتاج الحربي|Aswan=أسوان|Pharco=فاركو|Ceramica=سيراميكا|El Dakhleya=الداخلية|Tanta=طنطا|Baladeyet El Mahalla=بلدية المحلة|Petrojet=بتروجت|El Sekka El Hadid=السكة الحديد|Abu Qir=أبو قير|Olympic Club=الأولمبي|Al Nasr=النصر|Al Merrikh=المريخ|Espérance=الترجي|Étoile du Sahel=النجم الساحلي|Club Africain=النادي الإفريقي|FAR Rabat=الجيش الملكي|RS Berkane=نهضة بركان|Al Fateh=الفتح|Al Fayha=الفيحاء|Al Taawoun=التعاون|Al Wehda=الوحدة|Al Raed=الرائد|Abha=أبها|Damac=ضمك|Al Khaleej=الخليج|Al Riyadh=الرياض|Al Okhdood=الأخدود".split("|").map(s => s.split("=")).map(([a,b]) => [a.toLowerCase(), b]));
+const ar = n => { const k = String(n).trim().toLowerCase(); return AR_MAP.get(k) || AR_MAP.get(k.replace(/^fc |\sfc$/g, "")) || String(n).trim(); };
 
 const toast = (m, bad) => { const t = $("#toast"); t.textContent = m; t.className = "show" + (bad ? " bad" : ""); clearTimeout(tt); tt = setTimeout(() => t.className = "", 3200); };
 const ERR = { "auth/invalid-credential":"البريد أو كلمة السر غير صحيحة", "auth/invalid-email":"البريد غير صالح", "auth/email-already-in-use":"البريد مستخدم بالفعل", "auth/weak-password":"كلمة السر ضعيفة", "auth/too-many-requests":"محاولات كثيرة، حاول لاحقًا", "auth/network-request-failed":"تحقق من الاتصال بالإنترنت", "PERMISSION_DENIED":"ليست لديك صلاحية" };
 const fail = e => toast("تعذر تنفيذ العملية: " + (ERR[e.code] || e.code || e.message), true);
 
+/* ★ معالجة الشعارات: بديل تلقائي */
 addEventListener("error", e => {
   const i = e.target; if (i.tagName !== "IMG") return;
   if (i.classList.contains("bi")) { const b = document.createElement("i"); b.className = "bi"; b.textContent = i.dataset.l || "?"; i.replaceWith(b); }
-  else if (i.classList.contains("logo") || i.classList.contains("logo-img")) { if (!i.dataset.fb) { i.dataset.fb = 1; i.src = BALL; } }
+  else if (i.classList.contains("logo") || i.classList.contains("logo-img")) { if (!i.dataset.fb) { i.dataset.fb = 1; i.src = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#fff"/><text x="32" y="45" font-size="38" text-anchor="middle">ك</text></svg>'); } }
 }, true);
 
-/* ===== التعريب ===== */
-const AR = new Map("Premier League=الدوري الإنجليزي الممتاز|English Premier League=الدوري الإنجليزي الممتاز|La Liga=الدوري الإسباني|Spanish La Liga=الدوري الإسباني|Serie A=الدوري الإيطالي|Italian Serie A=الدوري الإيطالي|Bundesliga=الدوري الألماني|German Bundesliga=الدوري الألماني|Ligue 1=الدوري الفرنسي|French Ligue 1=الدوري الفرنسي|UEFA Champions League=دوري أبطال أوروبا|Champions League=دوري أبطال أوروبا|UEFA Europa League=الدوري الأوروبي|Europa League=الدوري الأوروبي|Conference League=دوري المؤتمر الأوروبي|Egyptian Premier League=الدوري المصري الممتاز|Egypt Premier League=الدوري المصري الممتاز|Saudi Pro League=دوري روشن السعودي|CAF Champions League=دوري أبطال أفريقيا|CAF Confederation Cup=الكونفدرالية الأفريقية|FA Cup=كأس الاتحاد الإنجليزي|EFL Cup=كأس الرابطة الإنجليزية|Carabao Cup=كأس الرابطة الإنجليزية|Copa del Rey=كأس ملك إسبانيا|World Cup=كأس العالم|Africa Cup of Nations=كأس الأمم الأفريقية|AFC Champions League=دوري أبطال آسيا|Eredivisie=الدوري الهولندي|Primeira Liga=الدوري البرتغالي|Super Lig=الدوري التركي|Real Madrid=ريال مدريد|Barcelona=برشلونة|Atletico Madrid=أتلتيكو مدريد|Sevilla=إشبيلية|Valencia=فالنسيا|Villarreal=فياريال|Real Sociedad=ريال سوسيداد|Athletic Club=أتلتيك بلباو|Real Betis=ريال بيتيس|Manchester City=مانشستر سيتي|Manchester United=مانشستر يونايتد|Liverpool=ليفربول|Arsenal=أرسنال|Chelsea=تشيلسي|Tottenham Hotspur=توتنهام|Tottenham=توتنهام|Newcastle United=نيوكاسل|Aston Villa=أستون فيلا|West Ham United=وست هام|Everton=إيفرتون|Bayern Munich=بايرن ميونخ|Borussia Dortmund=بوروسيا دورتموند|Bayer Leverkusen=باير ليفركوزن|RB Leipzig=لايبزيج|Paris Saint-Germain=باريس سان جيرمان|PSG=باريس سان جيرمان|Marseille=مارسيليا|Lyon=ليون|Monaco=موناكو|Juventus=يوفنتوس|Inter=إنتر ميلان|Inter Milan=إنتر ميلان|AC Milan=ميلان|Milan=ميلان|Napoli=نابولي|Roma=روما|AS Roma=روما|Lazio=لاتسيو|Atalanta=أتالانتا|Lecce=ليتشي|Fiorentina=فيورنتينا|Torino=تورينو|Bologna=بولونيا|Benfica=بنفيكا|Porto=بورتو|Sporting CP=سبورتينج لشبونة|Ajax=أياكس|Al Ahly=الأهلي|Zamalek=الزمالك|Pyramids=بيراميدز|Al Masry=المصري|Ismaily=الإسماعيلي|Future FC=فيوتشر|Ceramica Cleopatra=سيراميكا كليوباترا|Al Hilal=الهلال|Al Nassr=النصر|Al Ittihad=الاتحاد|Al Ahli=الأهلي السعودي|Al Ahli Jeddah=الأهلي السعودي|Al Shabab=الشباب|Al Ettifaq=الاتفاق|Wydad AC=الوداد|Raja Casablanca=الرجاء|Mamelodi Sundowns=صنداونز|Egypt=مصر|Saudi Arabia=السعودية|Morocco=المغرب|Algeria=الجزائر|Tunisia=تونس|Senegal=السنغال|Nigeria=نيجيريا|Brazil=البرازيل|Argentina=الأرجنتين|France=فرنسا|Germany=ألمانيا|Spain=إسبانيا|England=إنجلترا|Portugal=البرتغال|Italy=إيطاليا|Netherlands=هولندا|Belgium=بلجيكا|Croatia=كرواتيا|Uruguay=الأوروغواي".split("|").map(s => s.split("=")).map(([a,b]) => [a.toLowerCase(), b]));
-const nk = s => String(s).trim().toLowerCase().replace(/[.#$\[\]\/]/g, "_");
-const isAr = s => /[\u0600-\u06FF]/.test(s);
-const trc = (() => { try { return JSON.parse(LS.get("trc") || "{}"); } catch { return {}; } })();
-const known = n => { const k = String(n).trim().toLowerCase(); return AR.get(k) || AR.get(k.replace(/^fc |\sfc$/, "")) || data.names[nk(n)] || trc[nk(n)]; };
-const ar = n => known(n) || String(n).trim();
-/* A: تعريب وقت العرض (يعمل حتى على البيانات القديمة المحفوظة بالإنجليزي) */
-const A = n => { n = String(n ?? "").trim(); return !n || isAr(n) ? n : (known(n) || n); };
-const cn = c => { if (!c) return ""; try { return /^[a-z]{2}$/i.test(c) ? new Intl.DisplayNames(["ar"], { type:"region" }).of(c.toUpperCase()) : ar(c); } catch { return String(c); } };
-async function mymemory(n) {
-  try { const r = await fetch(`https://api.mymemory.translated.net/get?langpair=en|ar&q=${encodeURIComponent(n)}`); const t = (await r.json())?.responseData?.translatedText; return t && isAr(t) ? t : null; } catch { return null; }
-}
-let trBusy = false, trT = 0;
-async function trMissing(list) {
-  if (trBusy) return; const need = [...new Set(list.map(x => String(x ?? "").trim()).filter(n => n && !isAr(n) && !known(n)))].slice(0, 25);
-  if (!need.length) return; trBusy = true; let ch = false;
-  for (const n of need) { const t = await mymemory(n); if (t) { trc[nk(n)] = t; ch = true; } }
-  trBusy = false; if (ch) { LS.set("trc", JSON.stringify(trc)); render(); renderDetail(); }
-}
-function trAllMatches() {
-  if (Date.now() - trT < 60000) return; trT = Date.now();
-  trMissing(Object.values(data.matches).flatMap(m => [m.home, m.away, m.league]).concat(Object.values(data.channels).map(c => c.name)));
-}
-
-/* ===== الإشعارات ===== */
-let seen = new Set(JSON.parse(LS.get("seen") || "[]")), seenInit = LS.get("seen") !== null, stMap = JSON.parse(LS.get("stm") || "{}");
-const notifOn = () => "Notification" in window && Notification.permission === "granted" && LS.get("notif") === "1";
-const paintBell = () => $("#bell").textContent = notifOn() ? "🔔" : "🔕";
-function notify(t, b, id) {
-  if (!notifOn()) return;
-  try { const n = new Notification(t, { body:b, icon:"logo.jpeg", tag:id }); n.onclick = () => { focus(); location.hash = "#watch/matches/" + id; n.close(); }; } catch {}
-}
-function checkNew() {
-  if (!loaded.matches) return;
-  const ids = Object.keys(data.matches);
-  if (seenInit) for (const id of ids) {
-    const m = data.matches[id], s = st(m), nm = `${A(m.home)} × ${A(m.away)} — ${A(m.league)}`;
-    if (!seen.has(id) && s !== "done") notify("⚽ مباراة جديدة", nm, id);
-    else if (stMap[id] && stMap[id] !== "live" && s === "live") notify("🔴 بدأت المباراة الآن", nm, id);
-  }
-  seen = new Set(ids); stMap = Object.fromEntries(ids.map(i => [i, st(data.matches[i])])); seenInit = true;
-  LS.set("seen", JSON.stringify(ids)); LS.set("stm", JSON.stringify(stMap));
-}
-async function toggleBell() {
-  if (!("Notification" in window)) return toast("متصفحك لا يدعم الإشعارات", true);
-  if (notifOn()) { LS.set("notif", "0"); paintBell(); return toast("تم إيقاف الإشعارات"); }
-  const p = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
-  if (p === "granted") { LS.set("notif", "1"); toast("🔔 سيصلك إشعار عند كل مباراة جديدة"); } else toast("لم يتم السماح بالإشعارات", true);
-  paintBell();
-}
-
-for (const k of ["matches","channels","matchChannels","names"])
-  onValue(ref(db,k), s => { data[k] = s.val() || {}; loaded[k] = true; if (k === "matches") { checkNew(); trAllMatches(); } render(); }, e => { loaded[k] = true; render(); if (k !== "names") fail(e); });
+/* ★ تحميل البيانات */
+for (const k of ["matches","channels","matchChannels"])
+  onValue(ref(db,k), s => { data[k] = s.val() || {}; loaded[k] = true; render(); }, e => { loaded[k] = true; render(); fail(e); });
 onValue(ref(db,"settings/news"), s => { const v = s.val(); $("#news").hidden = !v; $("#newsTxt").textContent = v || ""; }, () => {});
-onValue(ref(db,"settings/hero"), s => { const v = s.val(); data.hero = v || ""; $("#hero").style.setProperty("--hero", /^https:\/\//.test(v || "") ? `url("${encodeURI(v)}")` : "none"); }, () => {});
+onValue(ref(db,"settings/heroBg"), s => { const v = s.val(); const h = $("#hero"); if (v && /^https:\/\//.test(v)) { h.classList.add("has-bg"); h.style.backgroundImage = `url(${v})`; } else { h.classList.remove("has-bg"); h.style.backgroundImage = ""; } }, () => {});
+onValue(ref(db,"settings/maintenance"), s => { const v = s.val(); $("#maint").hidden = !v; $("#home").hidden = !!v; $("#watch").hidden = !!v; }, () => {});
+onValue(ref(db,"settings/logo"), s => { const v = s.val(); if (v) { $("#siteLogo").src = v; document.querySelectorAll(".logo-img").forEach(i => i.src = v); } }, () => {});
 
-/* ===== مزامنة Matchora (من متصفح الأدمن) ===== */
-const BASES = ["https://matchora.st", "https://matchora.to"];
-const MATCHORA = { schedule:BASES[0] + "/api/v1/schedule", live:BASES[0] + "/api/v1/live" };
-const KEEP_DONE_MS = 7 * 864e5; /* المباريات المنتهية تبقى 7 أيام (بدون بث) ثم تُحذف */
+/* ★ تتبع المتصلين */
+const connRef = ref(db, "online/" + (auth.currentUser?.uid || "guest_" + Math.random().toString(36).slice(2, 9)));
+onDisconnect(connRef).remove();
+set(connRef, { t: serverTimestamp() });
+
+/* ===== Matchora 同步 ===== */
+const MATCHORA = { schedule: "https://matchora.st/api/v1/schedule", live: "https://matchora.st/api/v1/live" };
 let sr = { auto:"1" }, srTimer = null, srBusy = false, srMsg = "لم تتم مزامنة بعد";
 const srMsgSet = m => { srMsg = m; const e = $("#srStat"); if (e) e.textContent = m; };
 const loc = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}T${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`;
 
 function mList(j) {
   if (Array.isArray(j)) return j;
-  for (const k of ["data","matches","fixtures","events"]) if (Array.isArray(j?.[k])) return j[k];
-  return j && (j.id || j.home) ? [j] : [];
+  if (Array.isArray(j?.data)) return j.data;
+  if (Array.isArray(j?.matches)) return j.matches;
+  if (Array.isArray(j?.fixtures)) return j.fixtures;
+  if (j && (j.id || j.home)) return [j];
+  return [];
 }
 function mParse(m) {
   if (!m || m.id == null || !m.home || !m.away) return null;
   if (m.sport && !/soccer|football/i.test(m.sport)) return null;
-  const rawId = String(m.id).replace(/[.#$\[\]\/]/g, "_"), s0 = String(m.status || "");
+  const rawId = String(m.id).replace(/[.#$\[\]\/]/g, "_");
   let status = "soon";
-  if (m.finished === true || /^(FT|AET|PEN|FINISHED|ENDED|COMPLETE|FULL.?TIME)$/i.test(s0)) status = "done";
-  else if (m.live === true || /^(1H|2H|HT|ET|LIVE|INPLAY|PLAYING|BREAK)$/i.test(s0)) status = "live";
+  if (m.live === true) status = "live";
+  else if (m.finished === true) status = "done";
+  else if (/^(FT|AET|PEN|FINISHED|ENDED|COMPLETE)$/i.test(String(m.status || ""))) status = "done";
+  else if (/^(1H|2H|HT|ET|LIVE|INPLAY|PLAYING|BREAK)$/i.test(String(m.status || ""))) status = "live";
   let d;
   if (typeof m.kickoff === "number" || /^\d+$/.test(String(m.kickoff))) { const k = +m.kickoff; d = new Date(k < 1e12 ? k * 1000 : k); }
   else d = new Date(m.kickoff || m.start_time || m.date);
   if (isNaN(d)) return null;
-  const age = Date.now() - d;
-  if (status === "live" && age > LIVE_MAX) status = "done";
-  if (status === "soon" && age > SOON_MAX) status = "done";
-  const sc = m.score && typeof m.score !== "object" ? m.score : (m.home_score != null && m.away_score != null ? `${m.home_score} - ${m.away_score}` : "");
-  const v = { home:ar(m.home), away:ar(m.away), league:ar(m.league || "مباريات"), time:loc(d), ts:d.getTime(), status, score:status === "soon" ? "" : String(sc).replace(/\s*[–—-]\s*/, " - "), src:"matchora" };
+  if (status === "soon" && Date.now() - d > 3 * 36e5) status = "done";
+  const sc = m.score || (m.home_score != null && m.away_score != null ? `${m.home_score} - ${m.away_score}` : "");
+  const v = { home: ar(m.home), away: ar(m.away), league: ar(m.league || "مباريات"), time: loc(d), status, score: status === "soon" ? "" : sc, src: "matchora" };
   if (/^https:\/\//.test(m.home_badge || "")) v.homeLogo = m.home_badge;
   if (/^https:\/\//.test(m.away_badge || "")) v.awayLogo = m.away_badge;
-  const chs = Array.isArray(m.channels) ? m.channels : [];
-  v.channelCount = status === "done" ? 0 : (m.channel_count || chs.length || 0);
-  v.embedUrl = m.embed_url || `${BASES[0]}/embed/match/${m.id}`;
-  return { id:"mr_" + rawId, v, stream:v.embedUrl, channels:chs };
+  v.channelCount = m.channel_count || (Array.isArray(m.channels) ? m.channels.length : 0);
+  v.embedUrl = m.embed_url || `https://matchora.st/embed/match/${m.id}`;
+  return { id: "mr_" + rawId, v, stream: v.embedUrl, channels: Array.isArray(m.channels) ? m.channels : [] };
 }
 async function fetchM(url) {
-  const r = await fetch(url, { headers:{ Accept:"application/json" } });
+  const r = await fetch(url, { headers: { "Accept": "application/json" } });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(j.message || j.error || "HTTP " + r.status);
   return mList(j);
 }
-async function translateMissing(all, ups) {
-  const need = new Set();
-  const add = n => { if (n && !isAr(String(n)) && !known(n)) need.add(String(n).trim()); };
-  for (const x of all) { add(x.home); add(x.away); add(x.league); (Array.isArray(x.channels) ? x.channels : []).forEach(c => add(c?.name)); }
-  for (const n of [...need].slice(0, 25)) { const t = await mymemory(n); if (t) { data.names[nk(n)] = t; ups[`names/${nk(n)}`] = t; } }
-}
 async function srSync(manual) {
-  if (srBusy || !admin) return;
-  srBusy = true;
+  if (srBusy) return; srBusy = true;
   try {
-    const ups = {}, seenM = new Set(), cDone = new Set(), linked = new Set();
-    let nM = 0, nC = 0;
-    const [liveArr, schedArr] = await Promise.all([fetchM(MATCHORA.live).catch(() => []), fetchM(MATCHORA.schedule + "?watchable=1").catch(() => [])]);
-    const all = [...liveArr.map(x => ({ ...x, __live:true })), ...schedArr];
-    await translateMissing(all, ups);
+    const ups = {}; const seen = new Set(); let nM = 0, nC = 0;
+    let liveArr = []; try { liveArr = await fetchM(MATCHORA.live); } catch (e) {}
+    let schedArr = []; try { schedArr = await fetchM(MATCHORA.schedule + "?watchable=1"); } catch (e) {}
+    const all = [...liveArr.map(x => ({ ...x, __live: true })), ...schedArr];
     for (const raw of all) {
-      const m = mParse(raw);
-      if (!m || seenM.has(m.id)) continue;
-      seenM.add(m.id); nM++;
-      if (raw.__live && m.v.status === "soon") { m.v.status = "live"; if (!m.v.score) m.v.score = "0 - 0"; }
-      for (const [k, x] of Object.entries(m.v)) { if (k === "score" && !x && m.v.status !== "soon") continue; ups[`matches/${m.id}/${k}`] = x; }
-      if (m.v.status === "done") { ups[`streams/${m.id}/url`] = null; ups[`matchChannels/${m.id}`] = null; cDone.add(m.id); continue; }
-      ups[`streams/${m.id}/url`] = m.stream;
+      const m = mParse(raw); if (!m) continue; if (seen.has(m.id)) continue; seen.add(m.id); nM++;
+      if (raw.__live) { m.v.status = "live"; if (!m.v.score) m.v.score = "0 - 0"; }
+      for (const [k, x] of Object.entries(m.v)) ups[`matches/${m.id}/${k}`] = x;
+      if (m.stream) ups[`streams/${m.id}/url`] = m.stream;
       for (const c of m.channels) {
         if (!c || c.id == null) continue;
         const cid = "mc_" + String(c.id).replace(/[.#$\[\]\/]/g, "_");
-        ups[`channels/${cid}/name`] = ar(c.name || "قناة");
-        ups[`channels/${cid}/country`] = cn(c.country || c.language || c.lang || "");
-        ups[`channels/${cid}/quality`] = c.quality || null;
+        ups[`channels/${cid}/name`] = c.name || "قناة";
+        if (c.country) ups[`channels/${cid}/country`] = c.country;
+        if (c.quality) ups[`channels/${cid}/quality`] = c.quality;
         if (c.embed_url) ups[`streams/${cid}/url`] = c.embed_url;
         ups[`channels/${cid}/src`] = "matchora";
-        ups[`matchChannels/${m.id}/${cid}`] = true; linked.add(cid); nC++;
+        ups[`matchChannels/${m.id}/${cid}`] = true; nC++;
       }
     }
-    /* مباريات اختفت من الـ API: تُعتبر منتهية بعد 110 دقيقة من بدايتها، وتُحذف بعد 7 أيام */
-    const gone = new Set();
     for (const [id, m] of Object.entries(data.matches)) {
-      if (m.src !== "matchora" || seenM.has(id)) continue;
-      const d = MD(m), age = d ? Date.now() - d : 0;
-      if (age > KEEP_DONE_MS) { ups[`matches/${id}`] = null; ups[`streams/${id}`] = null; ups[`matchChannels/${id}`] = null; ups[`requests/${id}`] = null; gone.add(id); }
-      else if (age > 110 * 6e4) { if (m.status !== "done") ups[`matches/${id}/status`] = "done"; ups[`matches/${id}/channelCount`] = 0; ups[`streams/${id}/url`] = null; ups[`matchChannels/${id}`] = null; gone.add(id); }
+      const d = D(m.time);
+      if (m.src === "matchora" && d && Date.now() - d > 3 * 864e5 && !seen.has(id)) { ups[`matches/${id}`] = null; ups[`streams/${id}`] = null; ups[`matchChannels/${id}`] = null; }
     }
-    for (const [id, o] of Object.entries(data.matchChannels)) if (!seenM.has(id) && !gone.has(id)) Object.keys(o).forEach(c => linked.add(c));
-    for (const [id, c] of Object.entries(data.channels)) if (c.src === "matchora" && !linked.has(id)) { ups[`channels/${id}`] = null; ups[`streams/${id}`] = null; }
-    for (const id of cDone) ups[`requests/${id}`] = null;
     if (Object.keys(ups).length) await update(ref(db), ups);
-    srMsgSet(`✅ تمت المزامنة: ${nM} مباراة و ${nC} قناة — ${new Date().toLocaleTimeString("ar-EG")}`);
-  } catch (e) {
-    srMsgSet("⚠️ فشلت المزامنة: " + (e instanceof TypeError ? "المتصفح منع الطلب أو لا يوجد اتصال" : e.message));
-  }
+    srMsgSet(`تمت المزامنة: ${nM} مباراة و ${nC} قناة — ${new Date().toLocaleTimeString("ar-EG")}`);
+  } catch (e) { srMsgSet("فشلت المزامنة: " + (e instanceof TypeError ? "تعذر الاتصال" : e.message)); }
   srBusy = false;
 }
-function srLoop(m) {
-  clearInterval(srTimer); if (!admin) return;
-  srSync(m);
-  if (sr.auto === "1") srTimer = setInterval(srSync, 90000);
-}
-const srPanel = () => `<div class="panel"><h3>🔌 مزامنة Matchora</h3>
-  <p style="color:var(--mute);margin:0 0 12px">تسحب المباريات والمباشر كل 90 ثانية وتعرّب الأسماء تلقائيًا، وتنهي المباريات التي مضى على بدايتها أكثر من ساعتين ونصف، وتحذف المنتهية القديمة (أكثر من 7 أيام) مع بثها وقنواتها. تعمل طالما صفحة الأدمن مفتوحة.</p>
+function srLoop(m) { clearInterval(srTimer); if (sr.auto !== "1") { srSync(m); return; } srSync(m); srTimer = setInterval(srSync, 90000); }
+const srPanel = () => `<div class="panel"><h3>مزامنة Matchora</h3>
+  <p style="color:var(--mute);margin:0 0 12px">تسحب المباريات من <code>/api/v1/schedule</code> والمباشر من <code>/api/v1/live</code>، وتحدّث كل 90 ثانية.</p>
   <div class="fg"><label><span>التحديث التلقائي</span><select id="srAuto"><option value="1" ${sr.auto === "1" ? "selected" : ""}>مفعّل</option><option value="0" ${sr.auto === "0" ? "selected" : ""}>متوقف</option></select></label></div>
-  <div class="acts"><button class="btn main" data-act="srSave">💾 حفظ وسحب الآن</button><button class="btn" data-act="srNow">🔄 سحب الآن</button></div>
+  <div class="acts"><button class="btn main" data-act="srNow">سحب الآن</button></div>
   <p id="srStat" style="font-weight:700;margin:12px 0 0">${esc(srMsg)}</p></div>`;
 
-const paintUser = () => { const u = auth.currentUser; $("#who").textContent = u ? (u.displayName || u.email) + (admin ? " 👑" : "") : ""; $("#authBtn").textContent = u ? "خروج" : "تسجيل الدخول"; };
+const paintUser = () => { const u = auth.currentUser; $("#who").textContent = u ? (u.displayName || u.email) + (admin ? " (مشرف)" : "") : ""; $("#authBtn").textContent = u ? "خروج" : "تسجيل الدخول"; };
 
 onAuthStateChanged(auth, async u => {
-  subs.forEach(f => f()); subs = []; data.users = {}; data.blocked = {}; data.requests = {}; admin = false; clearInterval(srTimer);
+  subs.forEach(f => f()); subs = []; data.users = {}; data.blocked = {}; admin = false;
   if (u) {
     const chk = p => get(ref(db,p)).then(s => s.val()).catch(() => null);
     const [a, b] = await Promise.all([chk("admins/" + u.uid), chk("blocked/" + u.uid)]);
     if (b) { toast("هذا الحساب محظور", true); signOut(auth); return; }
     admin = a === true || ADMIN_EMAILS.includes((u.email || "").toLowerCase());
-    if (admin) {
-      const c = await chk("private/matchora"); if (c) sr = { auto:c.auto || "1" };
-      subs.push(
-        onValue(ref(db,"users"), s => { data.users = s.val() || {}; render(); }, () => {}),
-        onValue(ref(db,"blocked"), s => { data.blocked = s.val() || {}; render(); }, () => {}),
-        onValue(ref(db,"requests"), s => { data.requests = s.val() || {}; drawTabs(); }, () => {}));
-      srLoop();
-    }
+    if (admin) subs.push(onValue(ref(db,"users"), s => { data.users = s.val() || {}; render(); }, () => {}), onValue(ref(db,"blocked"), s => { data.blocked = s.val() || {}; render(); }, () => {}));
   }
   paintUser(); ready();
   if (!admin && !["matches","channels"].includes(tab)) tab = "matches";
   drawTabs();
-  if (cur && lastErr) loadStream(true);
+  if (cur && lastErr) loadStream();
 });
 
 const openLogin = () => { $("#login").hidden = false; $("#loginForm").email.focus(); };
@@ -455,279 +356,195 @@ $("#loginForm").onsubmit = async e => {
       await set(ref(db,"users/" + user.uid), { name, email });
       paintUser();
     } else await signInWithEmailAndPassword(auth, email, pass);
-    f.reset(); closeLogin(); toast("أهلاً بك 👋");
+    f.reset(); closeLogin(); toast("أهلاً بك");
   } catch (err) { fail(err); }
 };
 
 function drawTabs() {
-  const nr = Object.keys(data.requests).length;
-  const t = { matches:["⚽","المباريات"], channels:["📺","القنوات"], ...(admin && { requests:["📨",`الطلبات${nr ? " (" + nr + ")" : ""}`], users:["👥","المستخدمين"], settings:["⚙️","الإعدادات"], sync:["🔌","المزامنة"] }) };
-  $("#tabs").innerHTML = Object.entries(t).map(([k,[i,l]]) => `<button class="btn ${k===tab?"on":""}" data-act="tab" data-v="${k}">${i} ${l}</button>`).join("");
-  if (!document.activeElement?.closest?.("#edit")) renderForm(tab === "settings" ? { news:$("#newsTxt").textContent, hero:data.hero || "" } : {});
-  render();
+  const t = { matches:["المباريات"], channels:["القنوات"], ...(admin && { users:["المستخدمين"], settings:["الإعلان"], sync:["المزامنة"] }) };
+  $("#tabs").innerHTML = Object.entries(t).map(([k,[l]]) => `<button class="btn ${k===tab?"on":""}" data-act="tab" data-v="${k}">${l}</button>`).join("");
+  renderForm(tab === "settings" ? { news:$("#newsTxt").textContent, heroBg:"" } : {}); render();
 }
 
 function renderForm(v = {}, id = null) {
-  editId = id; const f = $("#edit"); f.hidden = !admin || ["users","sync","requests"].includes(tab); if (f.hidden) return;
+  editId = id; const f = $("#edit"); f.hidden = !admin || tab === "users" || tab === "sync"; if (f.hidden) return;
   const U = 'type="url" pattern="https://.*"';
   const i = (l,n,a="",c="") => `<label class="${c}"><span>${l}</span><input name="${n}" value="${esc(v[n])}" ${a}></label>`;
-  f.innerHTML = `<h3>${tab === "settings" ? "⚙️ إعدادات الموقع" : id ? "✏️ تعديل" : "➕ إضافة جديد"}</h3><div class="fg">` + (tab === "matches"
+  f.innerHTML = `<h3>${id ? "تعديل" : "إضافة جديد"}</h3><div class="fg">` + (tab === "matches"
     ? i("الفريق الأول","home","required") + i("الفريق الثاني","away","required") + i("البطولة","league","required") +
       i("الموعد","time",'type="datetime-local" required') + i("النتيجة (مثل 2 - 1)","score") +
       `<label><span>الحالة</span><select name="status">${Object.entries(ST).map(([k,t]) => `<option value="${k}" ${v.status===k?"selected":""}>${t}</option>`).join("")}</select></label>` +
       i("رابط شعار الأول (اختياري)","homeLogo",U) + i("رابط شعار الثاني (اختياري)","awayLogo",U) +
-      i("رابط بث يدوي (يُعرض أولاً — m3u8 / mp4 / يوتيوب / embed)","url",U,"w")
+      i("رابط البث https","url",U + " required","w")
     : tab === "channels" ? i("اسم القناة","name","required") + i("رابط البث https","url",U + " required","w")
-    : i("نص الإعلان (اتركه فارغًا لإخفائه)","news","","w") + i("رابط صورة الملعب في أعلى الموقع (https — اتركه فارغًا للافتراضي)","hero",U,"w")) +
-    `</div><div class="acts"><button class="btn main">${id ? "💾 حفظ التعديل" : tab === "settings" ? "💾 حفظ" : "🚀 نشر"}</button>${id ? '<button type="button" class="btn" data-act="cancel">إلغاء</button>' : ""}</div>`;
+    : i("نص الإعلان (اتركه فارغًا لإخفائه)","news","","w") + i("رابط صورة خلفية الملعب (https، اختياري)","heroBg",U,"w")) +
+    `</div><div class="acts"><button class="btn main">${id ? "حفظ التعديل" : "نشر"}</button>${id ? '<button type="button" class="btn" data-act="cancel">إلغاء</button>' : ""}</div>`;
 }
 $("#edit").onsubmit = async e => {
   e.preventDefault();
   const v = Object.fromEntries([...new FormData(e.target)].map(([k,x]) => [k, String(x).trim()]));
   try {
-    if (tab === "settings") {
-      await update(ref(db), { "settings/news":v.news || null, "settings/hero":v.hero || null }); renderForm({ news:v.news, hero:v.hero });
-    } else {
-      const { url, ...info } = v, id = editId || push(ref(db,tab)).key, ups = {};
-      if (tab === "matches") { const d = D(info.time); if (d) info.ts = d.getTime(); }
-      ups[`${tab}/${id}`] = { ...(editId ? data[tab][id] : {}), ...info, ...(tab === "matches" ? { hasManual:!!url } : {}) };
-      ups[`streams/${id}/manual`] = url || null;
-      if (tab === "matches" && url) ups[`requests/${id}`] = null;
-      await update(ref(db), ups); renderForm();
-    }
-    toast("تم الحفظ ✅");
+    if (tab === "settings") { await update(ref(db), { "settings/news": v.news || null, "settings/heroBg": v.heroBg || null }); renderForm({ news:v.news, heroBg:v.heroBg }); }
+    else { const { url, ...info } = v, id = editId || push(ref(db,tab)).key; await update(ref(db), { [`${tab}/${id}`]: info, [`streams/${id}`]: url ? { url } : null }); renderForm(); }
+    toast("تم الحفظ");
   } catch (err) { fail(err); }
 };
 
-/* ===== عناصر العرض ===== */
-const T = (n, l) => { const nn = A(n), c = [...String(nn || "")][0] || "?"; return `<div class="tm">${l && l.trim() ? `<img class="bi" src="${esc(l.trim())}" data-l="${esc(c)}" alt="" referrerpolicy="no-referrer" loading="lazy">` : `<i class="bi">${esc(c)}</i>`}<b>${esc(nn)}</b></div>`; };
+/* ★ عناصر العرض */
+const T = (n, l) => { const c = [...String(n || "")][0] || "?"; return `<div class="tm">${l && l.trim() ? `<img class="bi" src="${esc(l.trim())}" data-l="${esc(c)}" alt="" referrerpolicy="no-referrer">` : `<i class="bi">${esc(c)}</i>`}<b>${esc(n)}</b></div>`; };
 function cd(s, d) {
-  if (s === "live") return "🔥 جارية الآن"; if (s === "done") return "✅ انتهت المباراة"; if (!d) return "";
-  const m = Math.floor((d - Date.now()) / 6e4); if (m <= 0) return "⏰ حان موعدها";
+  if (s === "live") return "جارية الآن"; if (s === "done") return "انتهت المباراة"; if (!d) return "";
+  const m = Math.floor((d - Date.now()) / 6e4); if (m <= 0) return "حان موعدها";
   const dd = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60);
-  return "⏳ بعد " + (dd ? dd + " يوم " : "") + (h ? h + " س " : "") + (dd ? "" : m % 60 + " د");
+  return "بعد " + (dd ? dd + " يوم " : "") + (h ? h + " س " : "") + (dd ? "" : m % 60 + " د");
 }
-const when = d => d ? d.toLocaleString("ar-EG", { weekday:"short", day:"numeric", month:"short", hour:"numeric", minute:"2-digit" }) : "—";
-const mid = (m, s, d) => `<div class="mid"><span class="sc"><bdi>${esc(m.score || (s === "done" ? "—" : "ضد"))}</bdi></span>${s === "soon" && d ? `<small>${d.toLocaleTimeString("ar-EG",{hour:"numeric",minute:"2-digit"})}</small>` : s === "done" ? "<small>النتيجة النهائية</small>" : s === "live" ? "<small>النتيجة الحالية</small>" : ""}</div>`;
-const adm = id => admin ? `<button class="btn" data-act="edit" data-v="${id}" title="تعديل">✏️</button><button class="btn" data-act="del" data-v="${id}" title="حذف">🗑️</button>` : "";
-const hasStream = (id, m) => m.channelCount > 0 || m.hasManual || Object.keys(data.matchChannels[id] || {}).length > 0;
+const mid = (m, s, d) => `<div class="mid"><span class="sc"><bdi>${esc(m.score || "VS")}</bdi></span>${s === "soon" && d ? `<small>${timeCairo(d)}</small>` : ""}</div>`;
+const adm = id => admin ? `<button class="btn" data-act="edit" data-v="${id}" title="تعديل">تعديل</button><button class="btn" data-act="del" data-v="${id}" title="حذف">حذف</button>` : "";
 
 function matchCard(id, m, a = 1) {
-  const s = st(m), d = MD(m);
-  const btn = s === "done" ? `<button class="btn main">📋 تفاصيل المباراة</button>` : hasStream(id, m) ? `<button class="btn main">▶ شاهد الآن</button>` : `<button class="btn main">📨 اطلب بث المباراة</button>`;
+  const s = st(m), d = D(m.time);
+  const hasStream = (m.channelCount > 0) || !!m.embedUrl || (data.matchChannels?.[id] && Object.keys(data.matchChannels[id]).length > 0);
   return `<article class="card ${s}" data-act="watch" data-v="matches/${id}" tabindex="0">
-    <div class="ct"><span class="lg">🏆 ${esc(A(m.league))}</span><span class="pl ${s}">${ST[s]}</span></div>
+    <div class="ct"><span class="lg">${esc(m.league)}</span><span class="pl ${s}">${ST[s]}</span></div>
     <div class="vs">${T(m.home,m.homeLogo)}${mid(m,s,d)}${T(m.away,m.awayLogo)}</div>
-    <div class="cf"><span>📅 ${esc(when(d))}</span><span>${cd(s,d)}</span></div>
-    <div class="acts">${btn}${a ? adm(id) : ""}</div></article>`;
+    <div class="cf"><span>${esc(whenCairo(d))}</span><span>${cd(s,d)}</span></div>
+    <div class="acts">${hasStream ? `<button class="btn main">شاهد الآن</button>` : `<button class="btn" disabled>لا يوجد بث متاح</button>`}${a ? adm(id) : ""}</div></article>`;
 }
 const chanCard = (id, c, a = 1) => `<article class="card" data-act="watch" data-v="channels/${id}" tabindex="0">
-  <div class="ch"><i>📺</i><span>${esc(A(c.name))}<br><small style="color:var(--mute)">${esc(c.country || "بث مباشر")}</small></span></div>
-  <div class="acts"><button class="btn main">▶ شاهد الآن</button>${a ? adm(id) : ""}</div></article>`;
+  <div class="ch"><i>قناة</i><span>${esc(c.name)}<br><small style="color:var(--mute)">بث مباشر</small></span></div>
+  <div class="acts"><button class="btn main">شاهد الآن</button>${a ? adm(id) : ""}</div></article>`;
 
 function stats() {
   const ms = Object.values(data.matches), n = new Date();
   $("#sLive").textContent = ms.filter(m => st(m) === "live").length;
-  $("#sToday").textContent = ms.filter(m => { const d = MD(m); return d && d.toDateString() === n.toDateString(); }).length;
+  $("#sToday").textContent = ms.filter(m => { const d = D(m.time); return d && fmtCairo(d, { day:"numeric", month:"numeric", year:"numeric" }) === fmtCairo(n, { day:"numeric", month:"numeric", year:"numeric" }); }).length;
   $("#sChan").textContent = Object.keys(data.channels).length;
 }
-const empty = t => `<div class="empty"><i>⚽</i>${t}</div>`;
-const dayOf = m => { const d = MD(m); return d ? loc(d).slice(0, 10) : "0000-00-00"; };
-const todayK = () => loc(new Date()).slice(0, 10);
-function dlabel(k) {
-  const t = todayK(), n = loc(new Date(Date.now() + 864e5)).slice(0, 10);
-  const s = new Date(k + "T12:00").toLocaleDateString("ar-EG", { weekday:"long", day:"numeric", month:"long" });
-  return k === t ? "📅 اليوم — " + s : k === n ? "🌅 غدًا — " + s : "🗓️ " + s;
-}
-const dchip = k => { const t = todayK(), n = loc(new Date(Date.now() + 864e5)).slice(0, 10); return k === t ? "اليوم" : k === n ? "غدًا" : new Date(k + "T12:00").toLocaleDateString("ar-EG", { weekday:"short", day:"numeric", month:"short" }); };
+const empty = t => `<div class="empty"><i></i>${t}</div>`;
 
+/* ★ ترتيب: مباشر → اليوم → غدًا → قادمة → منتهية */
 function renderHome() {
   const q = $("#q").value.trim().toLowerCase(), hit = (...a) => a.join(" ").toLowerCase().includes(q);
   const show = tab === "matches" || tab === "channels";
   $("#hero").hidden = $("#tools").hidden = !show; $("#filters").hidden = tab !== "matches";
   let h = "";
   if (tab === "matches") {
-    const tk = todayK();
-    const rows = Object.entries(data.matches).filter(([,m]) => hit(A(m.home), A(m.away), A(m.league), m.home, m.away, m.league))
-      .map(([id,m]) => ({ id, m, s:st(m), k:dayOf(m), t:MD(m) ? +MD(m) : 0 }));
-    const liveR = rows.filter(r => r.s === "live").sort((a,b) => a.t - b.t), oldR = rows.filter(r => r.k < tk).sort((a,b) => b.t - a.t);
-    const days = [...new Set(rows.filter(r => r.k >= tk).map(r => r.k))]; if (!days.includes(tk)) days.push(tk); days.sort();
-    if (view !== "live" && view !== "old" && !days.includes(view)) view = tk;
-    $("#filters").innerHTML = `<button class="btn lv ${view==="live"?"on":""}" data-act="view" data-v="live">🔴 مباشر الآن (${liveR.length})</button>` +
-      days.map(k => `<button class="btn ${view===k?"on":""}" data-act="view" data-v="${k}">${dchip(k)} (${rows.filter(r => r.k === k).length})</button>`).join("") +
-      `<button class="btn ${view==="old"?"on":""}" data-act="view" data-v="old">📜 كل المباريات القديمة (${oldR.length})</button>`;
-    const sec = (cls, title, arr) => `<section class="sec"><h2 class="sh ${cls}">${title}<em>${arr.length}</em></h2><div class="grid">${arr.map(r => matchCard(r.id, r.m)).join("")}</div></section>`;
-    if (view === "live") { if (liveR.length) h = sec("live", '<span class="dot"></span> مباشر الآن', liveR); }
-    else if (view === "old") {
-      const g = {}; oldR.forEach(r => (g[r.k] ||= []).push(r));
-      h = Object.keys(g).sort().reverse().map(k => sec("", dlabel(k), g[k])).join("");
-    } else {
-      const day = rows.filter(r => r.k === view), by = x => day.filter(r => r.s === x).sort((a,b) => x === "done" ? b.t - a.t : a.t - b.t);
-      if (by("live").length) h += sec("live", '<span class="dot"></span> مباشر الآن', by("live"));
-      if (by("soon").length) h += sec("", "⏳ لم تبدأ بعد", by("soon"));
-      if (by("done").length) h += sec("", "✅ المباريات المنتهية", by("done"));
-    }
-    if (!h) h = empty(!loaded.matches ? "جاري التحميل…" : view === "live" ? "لا توجد مباريات مباشرة الآن" : view === "old" ? "لا توجد مباريات قديمة" : "لا توجد مباريات في هذا اليوم");
+    const all = Object.entries(data.matches), cnt = k => all.filter(([,m]) => k === "all" || st(m) === k).length;
+    $("#filters").innerHTML = Object.entries({ all:"الكل", ...ST }).map(([k,t]) => `<button class="btn ${k===filter?"on":""}" data-act="filter" data-v="${k}">${t} (${cnt(k)})</button>`).join("");
+    const now = new Date();
+    const todayKey = fmtCairo(now, { day:"numeric", month:"numeric", year:"numeric" });
+    const tomorrow = new Date(now); tomorrow.setDate(tomorrow.getDate() + 1);
+    const tomorrowKey = fmtCairo(tomorrow, { day:"numeric", month:"numeric", year:"numeric" });
+    const g = { live:[], today:[], tomorrow:[], upcoming:[], done:[] };
+    all.filter(([,m]) => hit(m.home,m.away,m.league)).forEach(([id,m]) => {
+      const s = st(m), d = D(m.time);
+      if (s === "live") g.live.push([id,m]);
+      else if (s === "done") g.done.push([id,m]);
+      else if (d && fmtCairo(d, { day:"numeric", month:"numeric", year:"numeric" }) === todayKey) g.today.push([id,m]);
+      else if (d && fmtCairo(d, { day:"numeric", month:"numeric", year:"numeric" }) === tomorrowKey) g.tomorrow.push([id,m]);
+      else g.upcoming.push([id,m]);
+    });
+    const tm = m => String(m.time);
+    g.live.sort(([,a],[,b]) => tm(a).localeCompare(tm(b)));
+    g.today.sort(([,a],[,b]) => tm(a).localeCompare(tm(b)));
+    g.tomorrow.sort(([,a],[,b]) => tm(a).localeCompare(tm(b)));
+    g.upcoming.sort(([,a],[,b]) => tm(a).localeCompare(tm(b)));
+    g.done.sort(([,a],[,b]) => tm(b).localeCompare(tm(a)));
+    const sections = [];
+    if (g.live.length && (filter === "all" || filter === "live")) sections.push(["live", "مباشر الآن", g.live]);
+    if (g.today.length && (filter === "all" || filter === "soon")) sections.push(["soon", "مباريات اليوم", g.today]);
+    if (g.tomorrow.length && (filter === "all" || filter === "soon")) sections.push(["soon", "مباريات الغد", g.tomorrow]);
+    if (g.upcoming.length && (filter === "all" || filter === "soon")) sections.push(["soon", "مباريات قادمة", g.upcoming]);
+    if (g.done.length && (filter === "all" || filter === "done")) sections.push(["done", "مباريات منتهية", g.done]);
+    h = sections.map(([cls, title, arr]) => `<section class="sec"><h2 class="sh ${cls}">${title}<em>${arr.length}</em></h2><div class="grid">${arr.map(([id,m]) => matchCard(id,m)).join("")}</div></section>`).join("");
+    if (!h) h = empty(loaded.matches ? "لا توجد مباريات حاليًا" : "جاري التحميل…");
   } else if (tab === "channels") {
-    const r = Object.entries(data.channels).filter(([,c]) => hit(c.name, A(c.name), c.country || ""));
+    const r = Object.entries(data.channels).filter(([,c]) => hit(c.name));
     h = r.length ? `<div class="grid">${r.map(([id,c]) => chanCard(id,c)).join("")}</div>` : empty(loaded.channels ? "لا توجد قنوات حاليًا" : "جاري التحميل…");
   } else if (tab === "users") {
     const r = Object.entries(data.users);
     h = r.length ? `<div class="grid">${r.map(([id,u]) => `<div class="panel u"><i class="bi">${esc([...String(u.name||u.email||"?")][0])}</i><div><b>${esc(u.name)}</b><small>${esc(u.email)}</small></div><button class="btn" data-act="block" data-v="${id}">${data.blocked[id] ? "فك الحظر" : "حظر"}</button></div>`).join("")}</div>` : empty("لا يوجد مستخدمون");
-  } else if (tab === "requests") {
-    if (document.activeElement?.closest?.("#list")) return;
-    const r = Object.entries(data.requests);
-    h = r.length ? `<div class="grid">${r.map(([id,x]) => `<div class="panel rq"><b>🏆 ${esc(A(x.league))}</b><div style="font-size:1.1rem;font-weight:900">${esc(A(x.home))} × ${esc(A(x.away))}</div><small style="color:var(--mute)">📅 ${esc(when(D(x.time)))} — 👥 ${Object.keys(x.u || {}).length} مشاهد يطلب البث</small><input id="rl_${esc(id)}" type="url" placeholder="رابط البث https" pattern="https://.*"><div class="acts"><button class="btn main" data-act="reqSet" data-v="${esc(id)}">▶ عرض البث</button><button class="btn" data-act="reqDel" data-v="${esc(id)}">تجاهل</button></div></div>`).join("")}</div>` : empty("لا توجد طلبات بث");
   }
-  if (tab === "sync") { if ($("#srAuto")) return; h = srPanel(); }
+  if (tab === "sync") { if ($("#srKey")) return; h = srPanel(); }
   $("#list").innerHTML = h;
 }
 
-/* ===== تفاصيل المباراة: النتيجة الحية، الهدافون، الترتيب (من نفس سيرفر Matchora) ===== */
-const nm = x => x && typeof x === "object" ? (x.name ?? x.full_name ?? x.short_name ?? x.display_name ?? "") : (x ?? "");
-function pScore(d) {
-  let s = d.score;
-  if (s && typeof s === "object") s = (s.home ?? s.h) != null && (s.away ?? s.a) != null ? `${s.home ?? s.h} - ${s.away ?? s.a}` : "";
-  if (typeof s === "string" && s.trim()) return s.replace(/\s*[–—:-]\s*/, " - ").trim();
-  if (d.home_score != null && d.away_score != null) return `${d.home_score} - ${d.away_score}`;
-  return "";
-}
-function pTable(d) {
-  let t = d.standings ?? d.table ?? d.league_table ?? d.standing; if (!t) return [];
-  if (!Array.isArray(t)) t = t.rows ?? t.table ?? t.standings ?? Object.values(t);
-  if (t.length && t[0] && Array.isArray(t[0].rows ?? t[0].table ?? t[0].standings)) t = t[0].rows ?? t[0].table ?? t[0].standings;
-  const rows = t.filter(r => r && typeof r === "object").map(r => ({ r:r.rank ?? r.position ?? r.pos, n:nm(r.team) || r.team_name || r.name || "", p:r.played ?? r.p ?? r.games ?? r.mp, w:r.won ?? r.wins ?? r.w, d:r.drawn ?? r.draws ?? r.draw ?? r.d, l:r.lost ?? r.losses ?? r.l, gf:r.goals_for ?? r.gf ?? r.goalsFor, ga:r.goals_against ?? r.ga ?? r.goalsAgainst, gd:r.goal_difference ?? r.gd ?? r.goalDifference, pt:r.points ?? r.pts })).filter(x => x.n);
-  return rows.sort((a,b) => (+a.r || 999) - (+b.r || 999));
-}
-function pDetail(j, m, id) {
-  let d = j?.data ?? j?.event ?? j?.match ?? j; if (Array.isArray(d)) d = d[0]; d = d || {};
-  const out = { id, raw:j, score:pScore(d), goals:[], table:pTable(d), names:[], ok:!!j };
-  const own = [].concat(d.goals || [], d.scorers || []);
-  const oth = [].concat(d.events || [], d.incidents || [], d.timeline || []).filter(e => e && /goal|هدف/i.test(String(e.type ?? e.kind ?? e.event ?? e.incident_type ?? e.name ?? "")) && !/disallow|cancel|miss/i.test(String(e.type ?? e.kind ?? e.event ?? e.incident_type ?? e.name ?? "")));
-  const hn = A(m.home), an = A(m.away);
-  for (const e of own.length ? own : oth) {
-    if (!e || typeof e !== "object") continue;
-    let p = nm(e.player ?? e.player_name ?? e.scorer ?? e.athlete); if (!p && own.length) p = nm(e.name);
-    if (!p) continue;
-    const min = e.minute ?? e.min ?? e.time ?? e.elapsed ?? e.clock ?? "", s = String(e.side ?? e.team_side ?? e.home_away ?? "").toLowerCase(), team = String(nm(e.team ?? e.team_name) || "");
-    const side = /home|^h$|^1$/.test(s) ? "h" : /away|^a$|^2$/.test(s) ? "a" : team ? (A(team) === hn ? "h" : A(team) === an ? "a" : "") : (e.is_home === true ? "h" : e.is_home === false ? "a" : "");
-    const t = String(e.type ?? e.kind ?? e.detail ?? e.incident_type ?? "").toLowerCase();
-    out.goals.push({ min:String(min), p, side, tag:/own/.test(t) ? "(عكسي)" : /pen/.test(t) ? "(ركلة جزاء)" : "", as:nm(e.assist ?? e.assist_player ?? e.assist_name) });
-  }
-  out.goals.sort((a,b) => (parseInt(a.min) || 0) - (parseInt(b.min) || 0));
-  out.names = out.goals.flatMap(g => [g.p, g.as]).concat(out.table.map(r => r.n));
-  return out;
-}
-async function loadDetail() {
-  if (!cur || cur[0] !== "matches") return;
-  const id = cur[1], m = data.matches[id]; if (!m || m.src !== "matchora") return renderDetail();
-  if (det.id === id && det.ok && st(m) === "done") return;
-  const rid = id.replace(/^mr_/, ""); let j = null;
-  for (const b of BASES) { try { const r = await fetch(`${b}/api/v1/events/${encodeURIComponent(rid)}`, { headers:{ Accept:"application/json" } }); if (r.ok) { j = await r.json(); break; } } catch {} }
-  if (!cur || cur[1] !== id) return;
-  det = pDetail(j, m, id); renderWatch(); renderDetail(); trMissing(det.names);
-}
-function renderDetail() {
-  const w = $("#wDetail"); if (!w) return;
-  const m = cur && cur[0] === "matches" ? data.matches[cur[1]] : null;
-  if (!m || m.src !== "matchora") { w.innerHTML = ""; return; }
-  if (det.id !== cur[1]) { w.innerHTML = `<div class="panel"><b>⏳ جاري تحميل تفاصيل المباراة…</b></div>`; return; }
-  const hn = A(m.home), an = A(m.away), s = st(m);
-  let h = "";
-  if (det.goals.length) h += `<div class="panel"><h3>⚽ ${s === "done" ? "هدافو المباراة" : "الأهداف حتى الآن"}</h3>${det.goals.map(g => `<div class="gl"><span>⚽</span><b>${esc(A(g.p))}</b> ${esc(g.tag)}${g.min ? `<small>الدقيقة ${esc(g.min)}</small>` : ""}${g.as ? `<small>صناعة: ${esc(A(g.as))}</small>` : ""}<em>${g.side === "h" ? esc(hn) : g.side === "a" ? esc(an) : ""}</em></div>`).join("")}</div>`;
-  else if (s !== "soon" && det.ok) h += `<div class="panel"><h3>⚽ الأهداف</h3><small style="color:var(--mute)">${m.score && !/^0 - 0$/.test(m.score) ? "لم يرسل السيرفر تفاصيل الهدافين لهذه المباراة" : "لا توجد أهداف مسجلة"}</small></div>`;
-  if (det.table.length) h += `<div class="panel"><h3>📊 ترتيب ${esc(A(m.league))}</h3><div class="tw"><table><thead><tr><th>#</th><th style="text-align:start">الفريق</th><th>لعب</th><th>فاز</th><th>تعادل</th><th>خسر</th><th>له</th><th>عليه</th><th>الفارق</th><th>النقاط</th></tr></thead><tbody>${det.table.map((r,i) => { const n = A(r.n); return `<tr class="${n === hn || n === an ? "me" : ""}"><td>${esc(r.r ?? i + 1)}</td><td class="n">${esc(n)}</td><td>${esc(r.p ?? "")}</td><td>${esc(r.w ?? "")}</td><td>${esc(r.d ?? "")}</td><td>${esc(r.l ?? "")}</td><td>${esc(r.gf ?? "")}</td><td>${esc(r.ga ?? "")}</td><td>${esc(r.gd ?? "")}</td><td class="pt">${esc(r.pt ?? "")}</td></tr>`; }).join("")}</tbody></table></div></div>`;
-  if (!h) h = `<div class="panel"><small style="color:var(--mute)">${det.ok ? "لا تتوفر بيانات الهدافين أو الترتيب من السيرفر لهذه المباراة" : "تعذر تحميل تفاصيل المباراة الآن، سيُعاد المحاولة تلقائيًا"}</small></div>`;
-  if (admin) h += `<details class="panel"><summary>🧪 البيانات الخام من السيرفر (للأدمن)</summary><pre dir="ltr" style="overflow:auto;max-height:320px;font-size:.75rem">${esc(JSON.stringify(det.raw, null, 1)?.slice(0, 8000))}</pre></details>`;
-  w.innerHTML = h;
+function renderChannelsForMatch(matchId) {
+  const wrap = $("#wChannelsWrap");
+  const link = data.matchChannels[matchId] || {};
+  const ids = Object.keys(link);
+  if (!ids.length) { wrap.innerHTML = ""; return; }
+  const chans = ids.map(cid => ({ id: cid, ...(data.channels[cid] || {}) })).filter(c => c.name);
+  if (!chans.length) { wrap.innerHTML = ""; return; }
+  wrap.innerHTML = `<div class="chBox"><h4>القنوات الناقلة — اختر قناة للمشاهدة</h4><div id="wChannels">${chans.map((c) => `<button class="chanBtn" data-act="pickChan" data-v="${c.id}" data-m="${matchId}"><span>${esc(c.name)}</span>${c.quality ? `<span class="q">${esc(c.quality)}</span>` : ""}${c.country ? `<span>${esc(c.country)}</span>` : ""}</button>`).join("")}</div></div>`;
 }
 
-/* ===== السيرفرات وصفحة المشاهدة ===== */
-async function getServers() {
-  const [t, id] = cur, g = async p => (await get(ref(db, p))).val(), s = [];
-  const man = await g(`streams/${id}/manual`); if (man) s.push({ n:"سيرفر الأدمن", url:man });
-  if (t === "channels") { const u = await g(`streams/${id}/url`); if (u) s.push({ n:A(data.channels[id]?.name) || "القناة", url:u }); return s; }
-  const main = await g(`streams/${id}/url`); if (main) s.push({ n:"السيرفر الرئيسي", url:main });
-  const cs = await Promise.all(Object.keys(data.matchChannels[id] || {}).map(async cid => { const c = data.channels[cid]; const u = c && await g(`streams/${cid}/url`).catch(() => null); return u ? { n:A(c.name), c:c.country, q:c.quality, url:u } : null; }));
-  return s.concat(cs.filter(Boolean));
-}
-function drawSrv() {
-  const w = $("#wChannelsWrap");
-  if (srv.length < 2) { w.innerHTML = ""; return; }
-  w.innerHTML = `<div class="chBox"><h4>📺 السيرفرات والقنوات الناقلة — يتحوّل البث تلقائيًا للأقرب في اللغة إذا توقف</h4><div id="wChannels">${srv.map((c,i) => `<button class="chanBtn ${i===si?"on":""}" data-act="pick" data-v="${i}"><span>${esc(c.n)}</span>${c.q ? `<span class="q">${esc(c.q)}</span>` : ""}${c.c ? `<span>${esc(c.c)}</span>` : ""}</button>`).join("")}</div></div>`;
-}
 function renderWatch() {
   const [t, id] = cur, it = data[t][id], b = $("#wInfo");
-  if (!it) { b.innerHTML = empty(loaded[t] ? "المحتوى غير موجود" : "جاري التحميل…"); $("#wTitle").textContent = ""; $("#wMore").innerHTML = ""; return; }
+  if (!it) { b.innerHTML = empty(loaded[t] ? "المحتوى غير موجود" : "جاري التحميل…"); $("#wTitle").textContent = ""; $("#wMore").innerHTML = ""; $("#wChannelsWrap").innerHTML = ""; return; }
   let more;
   if (t === "matches") {
-    const s = st(it), d = MD(it), sh = det.id === id && det.score ? { ...it, score:det.score } : it;
-    document.title = `${A(it.home)} × ${A(it.away)} | كورة بلس لايف`;
-    $("#wTitle").innerHTML = `<span class="pl ${s}">${ST[s]}</span> 🏆 ${esc(A(it.league))}`;
-    b.innerHTML = `<div class="vs">${T(it.home,it.homeLogo)}${mid(sh,s,d)}${T(it.away,it.awayLogo)}</div><div class="cf"><span>📅 ${esc(when(d))}</span><span>${cd(s,d)}</span></div>`;
-    if (s === "done") { if (!fin) { fin = true; tok++; stopMedia(); srv = []; drawSrv(); setOv(`<div style="font-size:2.6rem">🏁</div><b>انتهت المباراة</b><div style="font-size:2rem;font-weight:900;color:var(--gold)"><bdi>${esc(sh.score || "—")}</bdi></div><div>${esc(A(it.home))} × ${esc(A(it.away))}</div><small>تم إيقاف البث</small>`); } }
-    else if (fin) { fin = false; loadStream(true); }
-    more = Object.entries(data.matches).filter(([k]) => k !== id).sort(([,a],[,c]) => OR[st(a)] - OR[st(c)] || (+MD(a) || 0) - (+MD(c) || 0)).slice(0,6).map(([k,m]) => matchCard(k,m,0));
+    const s = st(it), d = D(it.time);
+    document.title = `${it.home} × ${it.away} | كورة بلس لايف`;
+    $("#wTitle").innerHTML = `<span class="pl ${s}">${ST[s]}</span> ${esc(it.league)}`;
+    b.innerHTML = `<div class="vs">${T(it.home,it.homeLogo)}${mid(it,s,d)}${T(it.away,it.awayLogo)}</div><div class="cf"><span>${esc(whenCairo(d))}</span><span>${cd(s,d)}</span></div>`;
+    renderChannelsForMatch(id);
+    more = Object.entries(data.matches).filter(([k]) => k !== id).sort(([,a],[,c]) => OR[st(a)] - OR[st(c)]).slice(0,6).map(([k,m]) => matchCard(k,m,0));
   } else {
-    document.title = `${A(it.name)} | كورة بلس لايف`;
-    $("#wTitle").innerHTML = `📺 ${esc(A(it.name))}`;
-    b.innerHTML = `<div class="ch" style="margin:0"><i>📺</i><span>${esc(A(it.name))}</span></div>`;
+    document.title = `${it.name} | كورة بلس لايف`;
+    $("#wTitle").innerHTML = esc(it.name);
+    b.innerHTML = `<div class="ch" style="margin:0"><i>قناة</i><span>${esc(it.name)}</span></div>`;
+    $("#wChannelsWrap").innerHTML = "";
     more = Object.entries(data.channels).filter(([k]) => k !== id).slice(0,6).map(([k,c]) => chanCard(k,c,0));
   }
-  $("#wMore").innerHTML = more.length ? `<section class="sec"><h2 class="sh">${t === "matches" ? "⚽ مباريات أخرى" : "📺 قنوات أخرى"}</h2><div class="grid">${more.join("")}</div></section>` : "";
+  $("#wMore").innerHTML = more.length ? `<section class="sec"><h2 class="sh">${t === "matches" ? "مباريات أخرى" : "قنوات أخرى"}</h2><div class="grid">${more.join("")}</div></section>` : "";
 }
 
 const setOv = h => { const o = $("#ov"); o.hidden = !h; o.innerHTML = h || ""; };
 const spin = '<div class="sp"></div><b>جاري تجهيز البث…</b>';
 function streamErr(k) {
-  lastErr = true; clearTimeout(stallT);
-  const m = cur && cur[0] === "matches" ? data.matches[cur[1]] : null;
-  if (k === "none") {
-    const req = auth.currentUser && m && data.requests?.[cur[1]]?.u?.[auth.currentUser.uid];
-    return setOv(`<div style="font-size:2.6rem">🚫</div><b>لا يوجد سيرفر عرض لهذه المباراة حاليًا</b>` +
-      (admin ? `<small>أضف رابط بث وسيظهر للجميع فورًا:</small><input id="mlink" type="url" placeholder="https://..."><button class="btn main" data-act="setLink">▶ عرض البث</button>`
-        : m ? (req ? `<small>✅ تم إرسال طلبك للإدارة، سيتم إضافة البث قريبًا</small>` : `<button class="btn main" data-act="req">📨 اطلب من الإدارة إضافة بث</button>`) : "") +
-      `<button class="btn" data-act="reload">تحديث</button>`);
+  lastErr = true;
+  const M = { auth:["سجّل الدخول لمشاهدة البث","login","تسجيل الدخول"], none:["لا توجد قناة ناقلة لهذه المباراة حالياً","reload","تحديث"], bad:["رابط البث غير صالح","reload","تحديث"], generic:["تعذّر تشغيل البث، جاري المحاولة التلقائية…","reload","إعادة المحاولة"] }[k] || ["خطأ غير متوقع في البث","reload","إعادة المحاولة"];
+  setOv(`<b>${M[0]}</b><button class="btn main" data-act="${M[1]}">${M[2]}</button>`);
+}
+function stopMedia() { hls?.destroy(); hls = null; $("#media").innerHTML = ""; }
+
+async function loadStream(overrideUrl) {
+  const my = ++tok; lastErr = false; stopMedia(); setOv(spin);
+  await authReady; if (my !== tok) return;
+  let url = overrideUrl;
+  if (!url && cur) {
+    const [t, id] = cur;
+    if (t === "matches") {
+      try {
+        url = (await get(ref(db, `streams/${id}/url`))).val();
+        if (!url) { const m = data.matches[id]; url = m?.embedUrl || `https://matchora.st/embed/match/${id.replace(/^mr_/, "")}`; }
+      } catch (e) { if (my === tok) streamErr(/permission/i.test(e.code + e.message) ? "auth" : "generic"); return; }
+    } else {
+      try { url = (await get(ref(db, `streams/${id}/url`))).val(); }
+      catch (e) { if (my === tok) streamErr(/permission/i.test(e.code + e.message) ? "auth" : "generic"); return; }
+    }
   }
-  const M = { auth:["🔒","سجّل الدخول لمشاهدة البث","login","تسجيل الدخول"], bad:["⚠️","رابط البث غير صالح","reload","تحديث"], generic:["📡","تعذّر تشغيل كل السيرفرات حاليًا، قد يكون البث متوقفًا مؤقتًا","reload","إعادة المحاولة"] }[k] || ["📡","خطأ غير متوقع في البث","reload","إعادة المحاولة"];
-  setOv(`<div style="font-size:2.6rem">${M[0]}</div><b>${M[1]}</b><button class="btn main" data-act="${M[2]}">${M[3]}</button>`);
-}
-function stopMedia() { clearTimeout(stallT); hls?.destroy(); hls = null; $("#media").innerHTML = ""; }
-async function loadStream(rebuild) {
-  const my = ++tok; lastErr = false; stopMedia();
-  if (fin) return;
-  setOv(spin); await authReady; if (my !== tok) return;
-  try { if (rebuild || !srv.length) { srv = await getServers(); si = 0; tried.clear(); } }
-  catch (e) { if (my === tok) streamErr(/permission/i.test(e.code + e.message) ? "auth" : "generic"); return; }
   if (my !== tok) return;
-  if (!srv.length) { drawSrv(); return streamErr("none"); }
-  drawSrv(); play(srv[si].url, my);
+  if (!url) return streamErr("none");
+  play(url, my);
 }
-function failover(my) {
-  if (my !== tok || !srv.length) return;
-  tried.add(si); const c0 = srv[si];
-  const left = srv.map((s,i) => i).filter(i => !tried.has(i)).sort((a,b) => (srv[b].c && srv[b].c === c0.c) - (srv[a].c && srv[a].c === c0.c));
-  if (!left.length) { tried.clear(); return streamErr("generic"); }
-  si = left[0]; toast("🔁 تم التحويل تلقائيًا إلى: " + srv[si].n);
-  const m2 = ++tok; stopMedia(); setOv(spin); drawSrv(); play(srv[si].url, m2);
-}
+
 function ytId(u) {
   const h = u.hostname.replace(/^www\.|^m\./, "");
   if (h === "youtu.be") return u.pathname.slice(1) || null;
   if (h === "youtube.com" || h === "youtube-nocookie.com") { if (u.pathname === "/watch") return u.searchParams.get("v"); const m = u.pathname.match(/^\/(?:embed|live|shorts)\/([\w-]+)/); return m && m[1]; }
   return null;
 }
+
 function play(url, my) {
-  let u; try { u = new URL(url); if (u.protocol !== "https:") throw 0; } catch { return failover(my); }
+  let u; try { u = new URL(url); if (u.protocol !== "https:") throw 0; } catch { return streamErr("bad"); }
   const alive = () => my === tok, media = $("#media"), p = u.pathname.toLowerCase();
   if (/\.(m3u8|mp4|webm|ogv|mov)$/.test(p)) {
-    const v = document.createElement("video");
-    v.controls = v.autoplay = v.playsInline = true; media.appendChild(v);
-    v.onplaying = () => { if (alive()) { setOv(null); clearTimeout(stallT); } };
-    v.onwaiting = () => { if (alive()) { clearTimeout(stallT); stallT = setTimeout(() => failover(my), 15000); } };
-    v.onerror = () => failover(my);
-    stallT = setTimeout(() => failover(my), 20000);
-    const go = () => v.play().catch(() => { v.muted = true; v.play().then(() => toast("البث يعمل بدون صوت، فعّل الصوت من المشغل")).catch(() => setOv(null)); });
+    const v = document.createElement("video"); v.controls = v.autoplay = v.playsInline = true; media.appendChild(v);
+    v.onplaying = () => { if (alive()) { setOv(null); lastErr = false; } };
+    v.onerror = () => { if (alive()) { lastErr = true; tryNextChannel(my); } };
+    const go = () => v.play().catch(() => { v.muted = true; v.play().then(() => toast("البث يعمل بدون صوت")).catch(() => setOv(null)); });
     if (/\.m3u8$/.test(p)) {
       if (window.Hls && Hls.isSupported()) {
         let r1 = 0, r2 = 0; hls = new Hls({ lowLatencyMode:true }); hls.loadSource(url); hls.attachMedia(v);
@@ -736,38 +553,32 @@ function play(url, my) {
           if (!d.fatal || !alive()) return;
           if (d.type === Hls.ErrorTypes.NETWORK_ERROR && r1++ < 3) setTimeout(() => hls && hls.startLoad(), 1500);
           else if (d.type === Hls.ErrorTypes.MEDIA_ERROR && r2++ < 3) hls.recoverMediaError();
-          else failover(my);
+          else { lastErr = true; tryNextChannel(my); }
         });
-      } else if (v.canPlayType("application/vnd.apple.mpegurl")) { v.src = url; go(); }
-      else failover(my);
+      } else if (v.canPlayType("application/vnd.apple.mpegurl")) { v.src = url; go(); } else streamErr("generic");
     } else { v.src = url; go(); }
     return;
   }
   const id = ytId(u), f = document.createElement("iframe");
   f.src = id ? `https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1` : url;
   f.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media"; f.allowFullscreen = true;
-  f.onload = () => { if (alive()) { setOv(null); clearTimeout(stallT); } };
-  stallT = setTimeout(() => alive() && failover(my), 25000);
-  media.appendChild(f);
+  f.onload = () => alive() && setOv(null); media.appendChild(f);
 }
-function openWatch(t, id) {
-  if (cur && cur[0] === t && cur[1] === id) return;
-  cur = [t, id]; fin = false; srv = []; si = 0; tried.clear(); det = { id:null }; clearInterval(detT);
-  $("#home").hidden = true; $("#watch").hidden = false; scrollTo(0, 0);
-  renderWatch(); renderDetail(); loadStream(true);
-  if (t === "matches") { loadDetail(); detT = setInterval(loadDetail, 30000); }
+
+function tryNextChannel(my) {
+  if (my !== tok || !cur || cur[0] !== "matches") { streamErr("generic"); return; }
+  const matchId = cur[1], link = data.matchChannels[matchId] || {}, ids = Object.keys(link);
+  if (ids.length <= 1) { streamErr("generic"); return; }
+  const cid = ids[Math.floor(Math.random() * ids.length)];
+  toast("جاري التبديل إلى قناة أخرى…");
+  (async () => { try { const url = (await get(ref(db, `streams/${cid}/url`))).val(); if (url && my === tok) { stopMedia(); play(url, my); } else streamErr("generic"); } catch { streamErr("generic"); } })();
 }
-function closeWatch() {
-  if (!cur) return; cur = null; fin = false; tok++; stopMedia(); clearInterval(detT); det = { id:null }; document.title = TITLE; $("#wChannelsWrap").innerHTML = ""; $("#wDetail").innerHTML = "";
-  $("#watch").hidden = true; $("#home").hidden = false; render();
-}
-function route() {
-  const m = location.hash.match(/^#watch\/(matches|channels)\/(.+)$/);
-  m ? openWatch(m[1], decodeURIComponent(m[2])) : closeWatch();
-}
+
+function openWatch(t, id) { if (cur && cur[0] === t && cur[1] === id) return; cur = [t, id]; $("#home").hidden = true; $("#watch").hidden = false; scrollTo(0, 0); renderWatch(); loadStream(); }
+function closeWatch() { if (!cur) return; cur = null; tok++; stopMedia(); document.title = TITLE; $("#watch").hidden = true; $("#home").hidden = false; render(); }
+function route() { const m = location.hash.match(/^#watch\/(matches|channels)\/(.+)$/); m ? openWatch(m[1], decodeURIComponent(m[2])) : closeWatch(); }
 function render() { stats(); cur ? renderWatch() : renderHome(); }
 
-/* ===== الأحداث ===== */
 const toHome = () => { history.replaceState(null, "", location.pathname + location.search); route(); };
 document.addEventListener("click", async e => {
   const el = e.target.closest("[data-act]"); if (!el) return;
@@ -775,49 +586,22 @@ document.addEventListener("click", async e => {
   if (act === "closeLogin" && e.target !== el) return;
   try {
     if (act === "tab") { tab = v; drawTabs(); }
-    else if (act === "view") { view = v; render(); }
+    else if (act === "filter") { filter = v; render(); }
     else if (act === "watch") location.hash = "#watch/" + v;
     else if (act === "back") toHome();
-    else if (act === "home") { tab = "matches"; view = null; drawTabs(); toHome(); scrollTo(0, 0); }
+    else if (act === "home") { tab = "matches"; drawTabs(); toHome(); scrollTo(0, 0); }
     else if (act === "go") $("#list").scrollIntoView({ behavior:"smooth" });
-    else if (act === "reload") { fin = false; loadStream(true); loadDetail(); }
-    else if (act === "next") { if (srv.length > 1) { tried.add(si); si = (si + 1) % srv.length; const m2 = ++tok; stopMedia(); setOv(spin); drawSrv(); play(srv[si].url, m2); } else toast("لا يوجد سيرفر آخر متاح"); }
-    else if (act === "pick") { si = +v; const m2 = ++tok; stopMedia(); setOv(spin); drawSrv(); play(srv[si].url, m2); toast("📺 " + srv[si].n); }
+    else if (act === "reload") loadStream();
     else if (act === "login") openLogin();
-    else if (act === "bell") toggleBell();
     else if (act === "closeLogin") closeLogin();
     else if (act === "auth") auth.currentUser ? signOut(auth) : openLogin();
-    else if (act === "full") {
-      const s = $("#stage"); if (document.fullscreenElement) document.exitFullscreen();
-      else if (s.requestFullscreen) s.requestFullscreen(); else $("#media video")?.webkitEnterFullscreen?.();
-    }
-    else if (act === "share") {
-      if (navigator.share) navigator.share({ title:document.title, url:location.href }).catch(() => {});
-      else { await navigator.clipboard.writeText(location.href); toast("تم نسخ الرابط 🔗"); }
-    }
-    else if (act === "req") {
-      const u = auth.currentUser; if (!u) return openLogin();
-      const [, id] = cur, m = data.matches[id];
-      await update(ref(db), { [`requests/${id}/home`]:m.home, [`requests/${id}/away`]:m.away, [`requests/${id}/league`]:m.league, [`requests/${id}/time`]:m.time, [`requests/${id}/u/${u.uid}`]:true });
-      toast("📨 تم إرسال طلبك للإدارة"); streamErr("none");
-    }
-    else if (act === "setLink" || act === "reqSet") {
-      const id = act === "setLink" ? cur[1] : v, url = ($(act === "setLink" ? "#mlink" : "#rl_" + id)?.value || "").trim();
-      if (!/^https:\/\/.+/.test(url)) return toast("اكتب رابط https صحيح", true);
-      await update(ref(db), { [`streams/${id}/manual`]:url, [`matches/${id}/hasManual`]:true, [`requests/${id}`]:null });
-      toast("تم عرض البث ✅"); if (cur && cur[1] === id) loadStream(true);
-    }
-    else if (act === "reqDel") await remove(ref(db, "requests/" + v));
-    else if (act === "srSave") {
-      sr = { auto:$("#srAuto").value }; await set(ref(db, "private/matchora"), sr); toast("تم الحفظ ✅"); srLoop(true);
-    }
+    else if (act === "full") { const s = $("#stage"); if (document.fullscreenElement) document.exitFullscreen(); else if (s.requestFullscreen) s.requestFullscreen(); else $("#media video")?.webkitEnterFullscreen?.(); }
+    else if (act === "share") { if (navigator.share) navigator.share({ title:document.title, url:location.href }).catch(() => {}); else { await navigator.clipboard.writeText(location.href); toast("تم نسخ الرابط"); } }
+    else if (act === "pickChan") { const cid = v, mid = el.dataset.m; document.querySelectorAll(".chanBtn").forEach(b => b.classList.remove("on")); el.classList.add("on"); try { const url = (await get(ref(db, `streams/${cid}/url`))).val(); if (url) { tok++; stopMedia(); setOv(spin); play(url, tok); } else toast("هذه القناة لا تحتوي على رابط بث", true); } catch { toast("تعذر تحميل رابط القناة", true); } }
     else if (act === "srNow") srSync(true);
     else if (act === "cancel") renderForm();
-    else if (act === "edit") {
-      const url = (await get(ref(db, `streams/${v}/manual`))).val();
-      renderForm({ ...data[tab][v], url }, v); scrollTo({ top:0, behavior:"smooth" });
-    }
-    else if (act === "del" && confirm("تأكيد الحذف؟")) await update(ref(db), { [`${tab}/${v}`]:null, [`streams/${v}`]:null, [`matchChannels/${v}`]:null, [`requests/${v}`]:null });
+    else if (act === "edit") { const url = (await get(ref(db, `streams/${v}/url`))).val(); renderForm({ ...data[tab][v], url }, v); scrollTo({ top:0, behavior:"smooth" }); }
+    else if (act === "del" && confirm("تأكيد الحذف؟")) await update(ref(db), { [`${tab}/${v}`]:null, [`streams/${v}`]:null });
     else if (act === "block") data.blocked[v] ? await remove(ref(db, "blocked/" + v)) : await set(ref(db, "blocked/" + v), true);
   } catch (err) { fail(err); }
 });
@@ -825,7 +609,7 @@ document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === 
 $("#q").oninput = render;
 addEventListener("hashchange", route);
 setInterval(render, 60000);
-paintBell(); drawTabs(); route();
+drawTabs(); route();
 </script>
 </body>
 </html>
