@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كورة بلس لايف</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--pitch:#0f5c3b;--bg:#eef3ef;--card:#fff;--ink:#10221a;--live:#c8102e;--line:#cfdcd3}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1a13;--card:#14261c;--ink:#eaf3ed;--line:#29463a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Cairo,sans-serif;color:var(--ink);background:var(--bg) center/cover fixed}
+header{background:var(--pitch);color:#fff;padding:14px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+h1{margin:0;font-size:1.5rem;font-weight:900;flex:1}
+main{max-width:980px;margin:auto;padding:12px}
+button,input{font:inherit;border-radius:6px;border:1px solid var(--line);padding:6px 12px;background:var(--card);color:var(--ink)}
+button{cursor:pointer}
+h2{border-bottom:3px solid var(--pitch);padding-bottom:4px;background:var(--bg)}
+h3{font-size:.95rem;display:flex;gap:6px;align-items:center}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.m{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}
+.row{display:grid;grid-template-columns:1fr auto 1fr;text-align:center;align-items:center;gap:8px;font-weight:700}
+img{width:40px;height:40px;object-fit:contain}h3 img{width:22px;height:22px}
+.score{font-size:1.5rem;font-weight:900;direction:ltr}
+.meta{text-align:center;font-size:.85rem;margin-top:6px}.live{color:var(--live);font-weight:900}
+.edit{display:grid;gap:4px;margin-top:8px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <h1>كورة بلس لايف</h1>
+  <button id="notify">فعّل الإشعارات</button>
+  <button id="adminBtn">دخول الأدمن</button>
+</header>
+<main>
+  <form id="login" class="m edit" hidden>
+    <input id="email" type="email" placeholder="البريد الإلكتروني" required>
+    <input id="pass" type="password" placeholder="كلمة السر" required>
+    <button>دخول</button>
+  </form>
+  <div id="settings" class="m edit" hidden>
+    <input id="bgUrl" placeholder="رابط صورة الخلفية (https)">
+    <button id="saveBg">حفظ الخلفية</button>
+    <button id="logout">خروج</button>
+  </div>
+  <p id="msg">جاري تحميل المباريات…</p>
+  <div id="list"></div>
+</main>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+<script>
+// ===== عدّل القيم دي =====
+const API_PROXY_URL = 'https://YOUR-WORKER.workers.dev/api/matches';
+firebase.initializeApp({
+  apiKey: 'YOUR_FIREBASE_WEB_API_KEY',
+  authDomain: 'ali1-2ac52.firebaseapp.com',
+  databaseURL: 'YOUR_DATABASE_URL',
+  projectId: 'ali1-2ac52'
+});
+// ========================
+
+const db = firebase.database(), auth = firebase.auth();
+const $ = id => document.getElementById(id);
+let matches = [], info = {}, isAdmin = false, known = null;
+
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const safe = u => /^https:\/\//i.test(u || '') ? u : '';
+const img = src => { const i = el('img'); i.alt = ''; if (safe(src)) i.src = src; else i.hidden = true; return i; };
+const keyOf = m => `${m.match_time}_${m.home_team_name}_${m.away_team_name}`.replace(/[.#$\[\]\/]/g, '-');
+const day = offset => { const d = new Date(); d.setDate(d.getDate() + offset); return d; };
+const apiDate = d => String(d.getDate()).padStart(2,'0') + String(d.getMonth()+1).padStart(2,'0') + d.getFullYear();
+const when = m => new Date(Number(m.match_time) * 1000);
+
+function section(m) {
+  const t = when(m), now = new Date();
+  if (m.match_status === 'live') return 'مباشر الآن';
+  if (now - t > 150 * 60000) return 'المنتهية';
+  if (t.toDateString() === now.toDateString()) return 'اليوم';
+  if (t.toDateString() === day(1).toDateString()) return 'غدًا';
+  return 'القادمة';
+}
+
+async function load() {
+  const queries = [`date=${apiDate(day(-1))}`, `date=${apiDate(day(0))}`, `date=${apiDate(day(1))}`, 'status=vs'];
+  const results = await Promise.allSettled(queries.map(async q => {
+    const r = await fetch(`${API_PROXY_URL}?${q}&all=1`);
+    if (!r.ok) throw new Error(r.status);
+    return (await r.json()).matches || [];
+  }));
+  const ok = results.filter(r => r.status === 'fulfilled');
+  if (!ok.length) { $('msg').textContent = 'تعذر تحميل المباريات. راجع رابط الـ Worker.'; return; }
+  const map = new Map();
+  ok.flatMap(r => r.value).forEach(m => map.set(keyOf(m), m));
+  matches = [...map.values()].sort((a, b) => a.match_time - b.match_time);
+  if (known && window.Notification?.permission === 'granted') {
+    const added = matches.filter(m => !known.has(keyOf(m))).length;
+    if (added) try { new Notification('كورة بلس لايف', { body: `تمت إضافة ${added} مباراة جديدة` }); } catch {}
+  }
+  known = new Set(map.keys());
+  render();
+}
+
+function card(m) {
+  const k = keyOf(m), x = info[k] || {}, sec = section(m), c = el('article', 'm');
+  const team = (logo, name) => { const d = el('div'); d.append(img(logo), el('div', '', name)); return d; };
+  const played = sec === 'المنتهية' || sec === 'مباشر الآن';
+  const row = el('div', 'row');
+  row.append(team(m.home_team_logo, x.home || m.home_team_name),
+    el('div', 'score', played ? `${m.homeTeamScore ?? '-'} : ${m.awayTeamScore ?? '-'}` : 'VS'),
+    team(m.away_team_logo, x.away || m.away_team_name));
+  c.append(row, el('div', sec === 'مباشر الآن' ? 'meta live' : 'meta',
+    sec === 'مباشر الآن' ? 'مباشر' : when(m).toLocaleString('ar-EG', { weekday:'long', hour:'numeric', minute:'2-digit' })));
+  if (x.channel) {
+    const p = el('div', 'meta', 'القناة الناقلة: ');
+    const a = el(safe(x.link) ? 'a' : 'span', '', x.channel);
+    if (safe(x.link)) { a.href = x.link; a.target = '_blank'; a.rel = 'noopener'; }
+    p.append(a); c.append(p);
+  }
+  if (isAdmin) {
+    const box = el('div', 'edit'), inputs = {};
+    [['home','اسم الفريق الأول بالعربي'],['away','اسم الفريق الثاني بالعربي'],['league','اسم الدوري بالعربي'],['channel','القناة الناقلة'],['link','رابط القناة الرسمي']].forEach(([f, label]) => {
+      const i = el('input'); i.placeholder = label; i.value = x[f] || ''; inputs[f] = i; box.append(i);
+    });
+    const save = (extra) => {
+      const data = { time: Number(m.match_time), hidden: !!x.hidden, ...extra };
+      for (const f in inputs) data[f] = inputs[f].value.trim();
+      db.ref('matchInfo/' + k).set(data).catch(e => alert(e.message));
+    };
+    const s = el('button', '', 'حفظ'); s.onclick = () => save();
+    const h = el('button', '', x.hidden ? 'إظهار المباراة' : 'إخفاء المباراة'); h.onclick = () => save({ hidden: !x.hidden });
+    box.append(s, h); c.append(box);
+  }
+  return c;
+}
+
+function render() {
+  // لا تمسح ما يكتبه الأدمن أثناء التحديث
+  if (isAdmin && $('list').contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return;
+  $('list').replaceChildren(); $('msg').textContent = '';
+  for (const title of ['مباشر الآن','اليوم','غدًا','القادمة','المنتهية']) {
+    const items = matches.filter(m => section(m) === title && (isAdmin || !info[keyOf(m)]?.hidden));
+    if (!items.length) continue;
+    $('list').append(el('h2', '', title));
+    const leagues = Map.groupBy ? Map.groupBy(items, m => m.league_name) : items.reduce((g, m) => g.set(m.league_name, [...(g.get(m.league_name) || []), m]), new Map());
+    leagues.forEach((group, name) => {
+      const h = el('h3'), grid = el('div', 'grid');
+      h.append(img(group[0].league_logo), group.map(m => info[keyOf(m)]?.league).find(Boolean) || name || '');
+      group.forEach(m => grid.append(card(m)));
+      $('list').append(h, grid);
+    });
+  }
+  if (!$('list').children.length) $('msg').textContent = 'لا توجد مباريات الآن.';
+}
+
+db.ref('matchInfo').on('value', s => { info = s.val() || {}; render(); });
+db.ref('settings/background').on('value', s => { const u = safe(s.val()); $('bgUrl').value = u; document.body.style.backgroundImage = u ? `url(${JSON.stringify(u)})` : ''; });
+
+auth.onAuthStateChanged(async user => {
+  isAdmin = !!user && (await db.ref('admins/' + user.uid).get()).val() === true;
+  $('settings').hidden = !isAdmin; $('adminBtn').hidden = isAdmin;
+  if (isAdmin) {
+    $('login').hidden = true;
+    // تنظيف بيانات المباريات الأقدم من 3 أيام
+    const old = await db.ref('matchInfo').orderByChild('time').endAt(Date.now()/1000 - 3*86400).get();
+    old.forEach(c => { c.ref.remove(); });
+  }
+  render();
+});
+$('adminBtn').onclick = () => $('login').hidden = !$('login').hidden;
+$('login').onsubmit = e => { e.preventDefault(); auth.signInWithEmailAndPassword($('email').value, $('pass').value).catch(() => alert('البريد أو كلمة السر غير صحيحة')); };
+$('logout').onclick = () => auth.signOut();
+$('saveBg').onclick = () => db.ref('settings/background').set($('bgUrl').value.trim()).catch(e => alert(e.message));
+$('notify').onclick = async () => { if ('Notification' in window && await Notification.requestPermission() === 'granted') $('notify').hidden = true; };
+
+load();
+setInterval(load, 180000);
+</script>
+</body>
+</html>
